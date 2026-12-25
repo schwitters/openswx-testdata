@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "kind": "native_assembly_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-25",
+  "description": "Four original assemblies with nested structure, a virtual part and parts changed by assembly features.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 2158,
+      "sha256": "1031c3ec9373d8a35b9ec44e23d474f9df71ece2cb3221de12af6351fed6fbb0"
+    },
+    {
+      "path": "Stift-Ø8 'lang'.SLDPRT",
+      "bytes": 94804,
+      "sha256": "63e28ebaab13bc2cae08e0ef3d1394f7619083f927f85b2c37dc418977409ee6"
+    },
+    {
+      "path": "bracket.SLDPRT",
+      "bytes": 103010,
+      "sha256": "950e1dff42c6bfd2f775463a7fe1ce7c03f93cfeec06b08a8386b3601832f860"
+    },
+    {
+      "path": "drilled-deep.SLDASM",
+      "bytes": 101109,
+      "sha256": "4b20748b212e5c45e72af17582f5fe6a57baa6752f82a5f137e4a29840180d24"
+    },
+    {
+      "path": "drilled-deep.STEP",
+      "bytes": 180772,
+      "sha256": "6bc47f92657902a341c0e3ed50b289bcc7d94cd67b845105a9d49a4a236bffca"
+    },
+    {
+      "path": "drilled-twin.SLDASM",
+      "bytes": 78681,
+      "sha256": "4ce9640a43695e3639f67cc4842f417f1923d84c649402c62bc37799ec07abc0"
+    },
+    {
+      "path": "drilled-twin.STEP",
+      "bytes": 78175,
+      "sha256": "67ef38c2937c65c57b7c0ead22e1b855e64f24f43d307f247a15855d22a8e6a5"
+    },
+    {
+      "path": "drilled.SLDASM",
+      "bytes": 84734,
+      "sha256": "1225cadad722bba424079fd1890b6866e7a8cb960df723578ee97974068474b6"
+    },
+    {
+      "path": "drilled.STEP",
+      "bytes": 138909,
+      "sha256": "29ea89879e95bb204c03b3dcbebea5b03474d0bd04c1f547b9f80847a1d99e75"
+    },
+    {
+      "path": "expected.json",
+      "bytes": 3565,
+      "sha256": "de7b09a16b8a3bf45f46d02571213042a628bcd936646199bbde718750152756"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 7902,
+      "sha256": "e2062df1deafca1ea01e24565bcc680e0beb5c77dd8a0224c53206f955c00029"
+    },
+    {
+      "path": "machine.SLDASM",
+      "bytes": 115557,
+      "sha256": "c0d9773379c9e630f0affd6461a68f57c8d934db774027ad29d12006c4e7ef0a"
+    },
+    {
+      "path": "machine.STEP",
+      "bytes": 97169,
+      "sha256": "617e28ed0879b228245694e960dc2cd249e77b7e9668a882d43783aca09346c0"
+    },
+    {
+      "path": "outer.SLDASM",
+      "bytes": 58475,
+      "sha256": "3a3b4f0ebd1680ca0cd829128eee51ed36a2f2673dbec61745e84075a21d5e9f"
+    },
+    {
+      "path": "twin.SLDPRT",
+      "bytes": 54132,
+      "sha256": "5428b646c2d252e8b4aa569534428f67a036d05bb1648e200f6948df64e48623"
+    },
+    {
+      "path": "unit.SLDASM",
+      "bytes": 53503,
+      "sha256": "686ddce8492c56723bf3f8df1365dd3a035a1b107feb88ccd8eba55e1958efd1"
+    },
+    {
+      "path": "washer.SLDPRT",
+      "bytes": 66357,
+      "sha256": "fbf3b1e39fe7e22c6154f995bab682ea4a3547ba2cd476581e7610e5fd4f6c43"
+    }
+  ]
+}

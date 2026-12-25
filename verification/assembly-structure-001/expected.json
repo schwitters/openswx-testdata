@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "source": "SolidWorks body mass properties and topology of each component",
+  "assemblies": {
+    "drilled": {
+      "placed_components": 7,
+      "parts": 5,
+      "assemblies": 2,
+      "bodies": [
+        {
+          "component": "bracket-1",
+          "volume_mm3": 3607.300918301276,
+          "faces": 8
+        },
+        {
+          "component": "bracket-2",
+          "volume_mm3": 3607.300918301276,
+          "faces": 8
+        },
+        {
+          "component": "bracket-3",
+          "volume_mm3": 3748.672587712817,
+          "faces": 7
+        },
+        {
+          "component": "unit-1/bracket-1",
+          "volume_mm3": 3607.300918301276,
+          "faces": 8
+        },
+        {
+          "component": "unit-1/Stift-Ø8 'lang'-1",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "unit-1/Stift-Ø8 'lang'-2",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        }
+      ]
+    },
+    "drilled-twin": {
+      "placed_components": 2,
+      "parts": 2,
+      "assemblies": 1,
+      "bodies": [
+        {
+          "component": "twin-1",
+          "volume_mm3": 1858.6283305884597,
+          "faces": 7
+        },
+        {
+          "component": "twin-1",
+          "volume_mm3": 2000.0000000000002,
+          "faces": 6
+        },
+        {
+          "component": "twin-2",
+          "volume_mm3": 1858.6283305884597,
+          "faces": 7
+        },
+        {
+          "component": "twin-2",
+          "volume_mm3": 1937.1681469282044,
+          "faces": 7
+        }
+      ]
+    },
+    "drilled-deep": {
+      "placed_components": 16,
+      "parts": 5,
+      "assemblies": 6,
+      "bodies": [
+        {
+          "component": "outer-1/unit-1/bracket-1",
+          "volume_mm3": 3685.8407346410213,
+          "faces": 8
+        },
+        {
+          "component": "outer-1/unit-1/Stift-Ø8 'lang'-1",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-1/unit-1/Stift-Ø8 'lang'-2",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-1/unit-2/bracket-1",
+          "volume_mm3": 3607.300918301276,
+          "faces": 8
+        },
+        {
+          "component": "outer-1/unit-2/Stift-Ø8 'lang'-1",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-1/unit-2/Stift-Ø8 'lang'-2",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-2/unit-1/bracket-1",
+          "volume_mm3": 3748.672587712817,
+          "faces": 7
+        },
+        {
+          "component": "outer-2/unit-1/Stift-Ø8 'lang'-1",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-2/unit-1/Stift-Ø8 'lang'-2",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-2/unit-2/bracket-1",
+          "volume_mm3": 3748.672587712817,
+          "faces": 7
+        },
+        {
+          "component": "outer-2/unit-2/Stift-Ø8 'lang'-1",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "outer-2/unit-2/Stift-Ø8 'lang'-2",
+          "volume_mm3": 1005.309649148734,
+          "faces": 3
+        },
+        {
+          "component": "bracket-1",
+          "volume_mm3": 3685.8407346410213,
+          "faces": 8
+        }
+      ]
+    }
+  }
+}

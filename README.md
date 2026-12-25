@@ -62,6 +62,10 @@ corners, and a plate with concave sides and a slot. All four can be exported to
 STEP since the general region check; the cross-bore benchmark above can be
 exported as well.
 
+Four original [assemblies](verification/assembly-structure-001/README.md) cover
+nested structure, placements, virtual, hidden and suppressed components, and
+parts that a feature of the assembly has changed.
+
 ## Start locally
 
 ```sh
