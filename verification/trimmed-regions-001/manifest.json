@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "native_trimmed_region_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-25",
+  "description": "Four original parts with generally trimmed cylinder, cone, sphere and plane faces.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1980,
+      "sha256": "eeb10efa63ed1c34814905a08dbcdd226ec68f3a887347693bfa6df530fa0ac4"
+    },
+    {
+      "path": "bored-cone.sldprt",
+      "bytes": 80605,
+      "sha256": "67e4819648adbd4ecf305351f3e026494396ce87efa641c61ed22587028c8ad4"
+    },
+    {
+      "path": "bored-cone.step",
+      "bytes": 37650,
+      "sha256": "566c29a2008a935b996090204aa5a5ad9f8507a3a770bf9f8632ba785d6e5934"
+    },
+    {
+      "path": "bored-tube.sldprt",
+      "bytes": 127224,
+      "sha256": "83ae37e2b871bf2906016b3afbb120d556abbab3e9bfac26160fa85394eda747"
+    },
+    {
+      "path": "bored-tube.step",
+      "bytes": 108420,
+      "sha256": "1c54476b69f302b0ca9282bee98152d26b94525ae6cb70391d6b7ed744a8fdf4"
+    },
+    {
+      "path": "expected.json",
+      "bytes": 911,
+      "sha256": "41ccc15ff69d7c2b8a70015a7db779f7e21dd1e29583d9645055edacc580a7b6"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 4414,
+      "sha256": "f7f7dd7a50b53253295108dc67cdec00ea816eb91f91a477fcc7a3556cc40c79"
+    },
+    {
+      "path": "rounded-block.sldprt",
+      "bytes": 116160,
+      "sha256": "60ef8abfe69e7930d6a74478e658f237e2a7e9d4c6c92f592dda0294d9d2e5d7"
+    },
+    {
+      "path": "rounded-block.step",
+      "bytes": 50151,
+      "sha256": "435259a0ca4f16fe2c2946ed4db0744d4e3d7bd06964f085601154f18a456247"
+    },
+    {
+      "path": "scalloped-plate.sldprt",
+      "bytes": 72806,
+      "sha256": "66106c77b01473ffd703f6029d82151e04d00bf111638ab2854a1e4e956dcc15"
+    },
+    {
+      "path": "scalloped-plate.step",
+      "bytes": 32015,
+      "sha256": "ea273c7253d9a4c32584787cf863370e426de5931b0a0c48c956a0e844f7f143"
+    }
+  ]
+}

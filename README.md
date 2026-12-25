@@ -56,6 +56,12 @@ with a negative control. Both complete exports pass native STEP comparison;
 paired native binary/text Parasolid references also establish future text-reader
 inputs without claiming text-decoder support.
 
+Four original [parts with trimmed analytic faces](verification/trimmed-regions-001/README.md)
+cover offset cross bores in a tube and in a cone, a block with rounded edges and
+corners, and a plate with concave sides and a slot. All four can be exported to
+STEP since the general region check; the cross-bore benchmark above can be
+exported as well.
+
 ## Start locally
 
 ```sh

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "source": "SolidWorks body mass properties and topology",
+  "parts": {
+    "bored-tube": {
+      "volume_mm3": 82062.2511983413,
+      "area_mm2": 19053.350369658627,
+      "edges": 12,
+      "faces": {
+        "cylinder": 6,
+        "plane": 2
+      }
+    },
+    "bored-cone": {
+      "volume_mm3": 78263.14856357494,
+      "area_mm2": 12582.68243366136,
+      "edges": 4,
+      "faces": {
+        "cone": 1,
+        "cylinder": 1,
+        "plane": 2
+      }
+    },
+    "rounded-block": {
+      "volume_mm3": 14418.106036232344,
+      "area_mm2": 3527.7698026646353,
+      "edges": 48,
+      "faces": {
+        "cylinder": 12,
+        "plane": 6,
+        "sphere": 8
+      }
+    },
+    "scalloped-plate": {
+      "volume_mm3": 16320.234510900942,
+      "area_mm2": 6617.8630273880135,
+      "edges": 24,
+      "faces": {
+        "cylinder": 6,
+        "plane": 4
+      }
+    }
+  }
+}

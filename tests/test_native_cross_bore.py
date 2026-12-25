@@ -127,18 +127,22 @@ class CrossBoreEvidenceTest(unittest.TestCase):
             self.assertEqual(report['model']['geometry_counts'], exp['source_geometry'])
 
     @unittest.skipUnless(os.environ.get('OPENSWX_CORPUS_EXPORTER'), 'STEP driver not configured')
-    def test_live_export_remains_explicitly_unsupported_without_partial_output(self):
+    def test_live_export_writes_the_bored_solid(self):
         exporter = str(Path(os.environ['OPENSWX_CORPUS_EXPORTER']).absolute())
         env = {**os.environ, 'OPENSWX_CORPUS_INTERSECTION_CHART_TOLERANCE': '1e-7',
-               'OPENSWX_CORPUS_INTERSECTION_SOLVE_TOLERANCE': '1e-9'}
+               'OPENSWX_CORPUS_INTERSECTION_SOLVE_TOLERANCE': '5e-10'}
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / 'preview.step'
             args = [exporter, str(DATA / 'cross-bore.sldprt'), '0', '2', str(target)]
             result = subprocess.run(args, env=env, capture_output=True, text=True)
-            self.assertEqual(result.returncode, 2, result.stderr)
-            self.assertEqual(json.loads(result.stdout)['message'],
-                             expected()['current_step_message'])
-            self.assertFalse(target.exists())
+            # expected.json records the state at the time of the capture. The
+            # exporter supports these intersections since trimmed-regions-001.
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            text = target.read_text()
+            self.assertEqual(text.count('=ADVANCED_FACE('), 4)
+            self.assertEqual(text.count('=EDGE_CURVE('), 4)
+            self.assertEqual(text.count('=B_SPLINE_CURVE_WITH_KNOTS('), 2)
+            target.unlink()
             env['OPENSWX_CORPUS_INTERSECTION_SOLVE_TOLERANCE'] = 'nan'
             result = subprocess.run(args, env=env, capture_output=True, text=True)
             self.assertEqual(result.returncode, 1)
