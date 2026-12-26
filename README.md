@@ -73,6 +73,9 @@ parts that a feature of the assembly has changed.
 Three original parts and two assemblies with [colours](verification/colours-001/README.md)
 cover colours of parts, bodies, features, faces and components.
 
+An original assembly with [mates](verification/mates-001/README.md) covers their
+types, suppression, alignment, values and limits in two configurations.
+
 ## Start locally
 
 ```sh

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "native_mate_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-26",
+  "description": "Original assembly with mates of all common types in two configurations.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1147,
+      "sha256": "473ee9ba03cf03dfcde0cee305bb961bca99cfd518565bc55b77e26d96845ecc"
+    },
+    {
+      "path": "block.SLDPRT",
+      "bytes": 56116,
+      "sha256": "68865bcad38a42a5d7efb98533b36cbca5bf09dc8e0673c78665312dd8ebb4c6"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 11092,
+      "sha256": "dd7596280115cf0dd35912c5d29ebba4ecc01772de2b6e6541f2a3dc938f2ba5"
+    },
+    {
+      "path": "mates.SLDASM",
+      "bytes": 107710,
+      "sha256": "6c432b489c2e3439d09f50d735e3a9a2798e928c5a0a0ecfdfee5e9c1c8d47ce"
+    },
+    {
+      "path": "mates.jsonl",
+      "bytes": 17258,
+      "sha256": "29987247a4c01ed953eb00e7acacf52452abaf5035d18d13973f5e1f1b4c9d1f"
+    },
+    {
+      "path": "pin.SLDPRT",
+      "bytes": 91681,
+      "sha256": "d920ec701079c7e97e7f7705de7fed4bf1c2ec5db1e6fe83e852b7c9a4b975b0"
+    },
+    {
+      "path": "ring.SLDPRT",
+      "bytes": 56398,
+      "sha256": "dd59b12017873e5f67b980aeb38fb44f65a4d52fe42f211bee80a601c91919b9"
+    },
+    {
+      "path": "sub.SLDASM",
+      "bytes": 53985,
+      "sha256": "f13be950bfd2abbc4041f543c2fe11069d2eacbfa7d500e57a181f9177d5dd56"
+    }
+  ]
+}
