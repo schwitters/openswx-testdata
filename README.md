@@ -70,6 +70,9 @@ Four original [assemblies](verification/assembly-structure-001/README.md) cover
 nested structure, placements, virtual, hidden and suppressed components, and
 parts that a feature of the assembly has changed.
 
+Three original parts and two assemblies with [colours](verification/colours-001/README.md)
+cover colours of parts, bodies, features, faces and components.
+
 ## Start locally
 
 ```sh

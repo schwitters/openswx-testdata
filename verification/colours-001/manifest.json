@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "kind": "native_colour_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-26",
+  "description": "Original parts and assemblies with colours of parts, bodies, features, faces and components.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1552,
+      "sha256": "dc8b3d1454ced821bd6bd65dae128965a4d66420a4f4f649f73b71236d19e0af"
+    },
+    {
+      "path": "default.SLDPRT",
+      "bytes": 56695,
+      "sha256": "bcc03a8c555da553c4fada29d7ac5bf3eb86979db79dcbbc321be0dc732aad8c"
+    },
+    {
+      "path": "default.STEP",
+      "bytes": 13354,
+      "sha256": "c8f35940f3ce947aac7fb9dc1ff46ed9b9f13e483134f61857b05f2be2fd3c82"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 5960,
+      "sha256": "47a60d83f6b0dcf5e7d0d30a534935bcd1c3278ca181e3377c980343a24c4900"
+    },
+    {
+      "path": "inner.SLDASM",
+      "bytes": 52804,
+      "sha256": "281fe0c6907ec7664684066f9b3642980234aac994973ab2d3182aca98407ad8"
+    },
+    {
+      "path": "inner.STEP",
+      "bytes": 87490,
+      "sha256": "53e9b15c5b203e5b5ab02232b45d0b807f390fc9ff5792a751a6314c68643251"
+    },
+    {
+      "path": "outer.SLDASM",
+      "bytes": 52715,
+      "sha256": "5edb9d6fd202065a681ec085ea4d128cfbe10f6e21c3f8b226f29d39097565b7"
+    },
+    {
+      "path": "outer.STEP",
+      "bytes": 107296,
+      "sha256": "9441995164e64bc60d1dcf043ef93cc3e707324bc3836f5b10ea60f99c0832f5"
+    },
+    {
+      "path": "painted.SLDPRT",
+      "bytes": 66073,
+      "sha256": "0093b9662081a0aff048d9884a6bc809ef068edfc56d1bfc29895d23618166ad"
+    },
+    {
+      "path": "painted.STEP",
+      "bytes": 66174,
+      "sha256": "d3affc82c469937c6010642b72b181de6b232415e95688a1c6299e5e65052c75"
+    },
+    {
+      "path": "plain.SLDPRT",
+      "bytes": 49280,
+      "sha256": "05051f5be6c29e1a309223be5495a494aeba19c5320ff852b84d61820d700d4b"
+    },
+    {
+      "path": "plain.STEP",
+      "bytes": 13346,
+      "sha256": "22e2d6dd5c857b3261518e72016e2053cb86e8faf1a4b11638fe676ee0f2e99d"
+    }
+  ]
+}
