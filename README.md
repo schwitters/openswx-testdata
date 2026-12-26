@@ -62,6 +62,10 @@ corners, and a plate with concave sides and a slot. All four can be exported to
 STEP since the general region check; the cross-bore benchmark above can be
 exported as well.
 
+Six original [parts with free-form and revolved faces](verification/freeform-faces-001/README.md)
+cover lofts with tolerant edges, an ellipse as profile of a revolved face, a step
+of one micrometre and a sphere without edges.
+
 Four original [assemblies](verification/assembly-structure-001/README.md) cover
 nested structure, placements, virtual, hidden and suppressed components, and
 parts that a feature of the assembly has changed.

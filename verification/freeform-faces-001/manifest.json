@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "kind": "native_freeform_face_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-26",
+  "description": "Six original parts with B-surfaces, a revolved ellipse, a thin step and a complete sphere.",
+  "artifacts": [
+    {
+      "path": "elliptic-ring.sldprt",
+      "bytes": 116096,
+      "sha256": "1dc1eb93b3ef93121c94fc758eb0be5f1d8389217b3371a992982c911d6347b5"
+    },
+    {
+      "path": "elliptic-ring.step",
+      "bytes": 18267,
+      "sha256": "b395a5d49893007844dc38f5099cfe6e6691251bebefdadfb3abdf5c08aac164"
+    },
+    {
+      "path": "expected.json",
+      "bytes": 1223,
+      "sha256": "ebfd415342709d33f69f55f3c4aaaaef38a11be3d1a3ff6b4a52b2f09720c01b"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 6741,
+      "sha256": "629ca20033305fdf37f7d2317feb3d3bc96672eac01bca5726d462ad663d2157"
+    },
+    {
+      "path": "oblique-half-apex.sldprt",
+      "bytes": 92116,
+      "sha256": "b464759faede61bf4e92f8d860f26bd7d0277bcb31e0200400ab7ee8e41ca971"
+    },
+    {
+      "path": "oblique-half-apex.step",
+      "bytes": 18012,
+      "sha256": "d913329291d6a5fa8d11c8b909e5e700279560719f985ec7bd689c482f03f163"
+    },
+    {
+      "path": "oblique-half-cone.sldprt",
+      "bytes": 98537,
+      "sha256": "c7c48be33d2f5d53e0b55a57d6258aa6e0fd11e1e4497d12e308bb0b83c15108"
+    },
+    {
+      "path": "oblique-half-cone.step",
+      "bytes": 19788,
+      "sha256": "df13ae091e5d26b97b3ea8b83012992d6c2c17f90c586ea157935cb05b50ee6d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2493,
+      "sha256": "cf0fa1780d599cc8299f1f6f9a4f1b24022d9288a44401ccf1408c9f70904ee2"
+    },
+    {
+      "path": "sphere.sldprt",
+      "bytes": 136397,
+      "sha256": "7ee83101430da148663b02f7a8787f144a205d08ea142c53c88c7514eaafdab7"
+    },
+    {
+      "path": "sphere.step",
+      "bytes": 8287,
+      "sha256": "213f4a4e01a538d773ed66dddb179959a12db9c8bcc2de7d070b496076a191ae"
+    },
+    {
+      "path": "thin-step.sldprt",
+      "bytes": 67722,
+      "sha256": "5cb3929a7d0452152b29eccfd369e72865d0d47cc70cd302bf1a6880ccce19d4"
+    },
+    {
+      "path": "thin-step.step",
+      "bytes": 17620,
+      "sha256": "388760322a920da5c3f7c038ea802334092b2dc86001a72cb1d5b0b702e1cb69"
+    },
+    {
+      "path": "twisted-loft.sldprt",
+      "bytes": 108473,
+      "sha256": "d06bfa0d1886c67deb6012196652404a3f9cf482f2f8f71548c71adb914033ed"
+    },
+    {
+      "path": "twisted-loft.step",
+      "bytes": 20974,
+      "sha256": "46dab73f39cac263dd75afdf0cad2d8a114f6e56b347d562445ce13587bc0b5c"
+    }
+  ]
+}
