@@ -85,6 +85,9 @@ cover patterns, a mirror, a shell, merged faces and a derived part.
 Four original parts with [dimensions of features](verification/feature-dimensions-001/README.md)
 cover lengths, angles, sheet metal, a tapped hole and all types of tolerances.
 
+An original part of [sheet metal](verification/sheet-metal-thickness-001/README.md)
+has a different thickness in each of its two configurations.
+
 ## Start locally
 
 ```sh

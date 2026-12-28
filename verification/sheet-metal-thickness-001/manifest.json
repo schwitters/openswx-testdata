@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_sheet_metal_thickness_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "Original part of sheet metal with a different thickness in each configuration.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 880,
+      "sha256": "d8999124102c225bf5384ddd2728757c0f18b20a7e2b9fa4674d7f3764f923a8"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 7703,
+      "sha256": "a00cd2fc5861c5170ff91fd41160f2f891cd383a4ce132eaa12e97bb1e201c92"
+    },
+    {
+      "path": "thickness.SLDPRT",
+      "bytes": 82949,
+      "sha256": "47ab29a133030704af906b047622f57278b0e26b66cf91804abebd60399cde9c"
+    },
+    {
+      "path": "thickness.jsonl",
+      "bytes": 192,
+      "sha256": "e65cd7dfa518f1baf2331883fd672d55a83a3e54f94643f5ffaaafe5b628f1f7"
+    }
+  ]
+}
