@@ -1,0 +1,598 @@
+{"part": "v0-base", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "v1-c-suppressed", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "v2-ae-suppressed", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "v3-e-before-b", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "v4-a-to-end", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "v5-rollback-after-c", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": true}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": true}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": true}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": true}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": true}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": true}
+{"part": "v6-two-configs", "active": "Default", "configurations": ["Default", "K2"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false, true], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"part": "v7-two-configs-k2", "active": "K2", "configurations": ["Default", "K2"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false, true], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"part": "v8-three-configs", "active": "Default", "configurations": ["Default", "K2", "K3"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false, true, true], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false, true, false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false, false, true], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false, false, false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false, false], "rolled_back": false}
+{"part": "v9-folder", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 62, "name": "Ordner_BC", "type": "FtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 63, "name": "Folder1___EndTag___", "type": "FtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "v10-order-config-rollback", "active": "Default", "configurations": ["Default", "K2"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false, true], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [true, false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"part": "w0-child", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 62, "name": "Sketch6", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 68, "name": "F_G", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 62, "name": "Sketch6", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "w1-parent-suppressed", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 62, "name": "Sketch6", "type": "ProfileFeature", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 68, "name": "F_G", "type": "ICE", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 62, "name": "Sketch6", "type": "ProfileFeature", "suppressed": [true], "rolled_back": false}
+{"part": "w2-folder-suppressed", "active": "Default", "configurations": ["Default"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 62, "name": "Ordner_BC", "type": "FtrFolder", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [true], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 63, "name": "Folder1___EndTag___", "type": "FtrFolder", "suppressed": [true], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false], "rolled_back": false}
+{"part": "w3-inactive-parent", "active": "Default", "configurations": ["Default", "K2"]}
+{"level": 0, "id": 8, "name": "Comments", "type": "CommentsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 23, "name": "Favorites", "type": "FavoriteFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 24, "name": "History", "type": "HistoryFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 25, "name": "Selection Sets", "type": "SelectionSetFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 22, "name": "Sensors", "type": "SensorFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 7, "name": "Design Binder", "type": "DocsFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 1, "name": "Annotations", "type": "DetailCabinet", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 17, "name": "Notes", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 18, "name": "Notes1___EndTag___", "type": "NotesAreaFtrFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 10, "name": "Surface Bodies", "type": "SurfaceBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 9, "name": "Solid Bodies", "type": "SolidBodyFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 6, "name": "Lights and Cameras", "type": "EnvFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 12, "name": "Ambient", "type": "AmbientLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 13, "name": "Directional1", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 14, "name": "Directional2", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 15, "name": "Directional3", "type": "DirectionLight", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 21, "name": "Markups", "type": "InkMarkupFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 16, "name": "Equations", "type": "EqnFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 11, "name": "Material <not specified>", "type": "MaterialFolder", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 2, "name": "Front Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 3, "name": "Top Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 4, "name": "Right Plane", "type": "RefPlane", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 5, "name": "Origin", "type": "OriginProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 32, "name": "F_A", "type": "Extrusion", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 26, "name": "Skizze_F_A", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 40, "name": "F_B", "type": "ICE", "suppressed": [false, true], "rolled_back": false}
+{"level": 1, "id": 33, "name": "Skizze_F_B", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 47, "name": "F_C", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 41, "name": "Skizze_F_C", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 54, "name": "F_D", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 48, "name": "Skizze_F_D", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 61, "name": "F_E", "type": "ICE", "suppressed": [false, false], "rolled_back": false}
+{"level": 1, "id": 55, "name": "Skizze_F_E", "type": "ProfileFeature", "suppressed": [false, false], "rolled_back": false}
+{"level": 0, "id": 62, "name": "Sketch6", "type": "ProfileFeature", "suppressed": [false, true], "rolled_back": false}
+{"level": 0, "id": 68, "name": "F_G", "type": "ICE", "suppressed": [false, true], "rolled_back": false}
+{"level": 1, "id": 62, "name": "Sketch6", "type": "ProfileFeature", "suppressed": [false, true], "rolled_back": false}

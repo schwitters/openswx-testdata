@@ -76,6 +76,9 @@ cover colours of parts, bodies, features, faces and components.
 An original assembly with [mates](verification/mates-001/README.md) covers their
 types, suppression, alignment, values and limits in two configurations.
 
+Fifteen original parts with [feature trees](verification/features-001/README.md) cover
+order, folders, rollback and suppression in up to three configurations.
+
 ## Start locally
 
 ```sh

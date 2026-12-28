@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "kind": "native_feature_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-28",
+  "description": "Original parts with different order, suppression and rollback of features.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1799,
+      "sha256": "4a0d9cf96b2c91dfe1e83501cf96e81d8e7e970f19ef9060a5fcd6bff1340fdb"
+    },
+    {
+      "path": "features.jsonl",
+      "bytes": 69140,
+      "sha256": "03d68f048933d6ec0028ea006e77ce3726f42715bea7b5aca7daa5116353bece"
+    },
+    {
+      "path": "generate-dependencies.cs",
+      "bytes": 5451,
+      "sha256": "135622ce6dd7413733c7129f63d746da18d725ddd7004a48977127136d95381b"
+    },
+    {
+      "path": "generate-order.cs",
+      "bytes": 5318,
+      "sha256": "1a563ee4d4092af442c30445655b6491056ef2cad0242785f7689cb5be123288"
+    },
+    {
+      "path": "v0-base.SLDPRT",
+      "bytes": 64119,
+      "sha256": "9f2fdaa57b59ab74ee1ac752cd83c10c93a98946fcf94a04c84ca6f46451aeff"
+    },
+    {
+      "path": "v1-c-suppressed.SLDPRT",
+      "bytes": 57868,
+      "sha256": "3cba826aa461960909a3cea3f6d5e66c08b5fa01dcee3c51c4dff6628881e166"
+    },
+    {
+      "path": "v10-order-config-rollback.SLDPRT",
+      "bytes": 94627,
+      "sha256": "627b6a271e3758a1b9932cea463823bf38b456e893ffbc5fcb76afd3b91a92fc"
+    },
+    {
+      "path": "v2-ae-suppressed.SLDPRT",
+      "bytes": 58858,
+      "sha256": "7ac139a01d732ff61c336f000551dfc036bdcf8253dc964bad0d66d45d7eb198"
+    },
+    {
+      "path": "v3-e-before-b.SLDPRT",
+      "bytes": 63766,
+      "sha256": "f8b62b990cb00d7cb4d4d9f187dfa69146d46d1d710e793eef81d8426c999a65"
+    },
+    {
+      "path": "v4-a-to-end.SLDPRT",
+      "bytes": 64255,
+      "sha256": "27442a5b06d993fb9ed056cd23b3b8ff09400579b83e5c674445d8df17199b01"
+    },
+    {
+      "path": "v5-rollback-after-c.SLDPRT",
+      "bytes": 58457,
+      "sha256": "4bec1ede356088c023e856dde23e27210d26cc98d087ed07a76b15669efe1104"
+    },
+    {
+      "path": "v6-two-configs.SLDPRT",
+      "bytes": 104592,
+      "sha256": "97f35627c95226539a531f77df4511b7c1ffb4b669643d330194fe1dd5abdeeb"
+    },
+    {
+      "path": "v7-two-configs-k2.SLDPRT",
+      "bytes": 100704,
+      "sha256": "47f6bb8ff6680b6b8e436fed4a65a56ea526b049472bbf9e67b2db8d960deca7"
+    },
+    {
+      "path": "v8-three-configs.SLDPRT",
+      "bytes": 139202,
+      "sha256": "3cb6d1230107f82b421e7f7af56f6b9a723a2d1defcd7603f65116bf012c7181"
+    },
+    {
+      "path": "v9-folder.SLDPRT",
+      "bytes": 64543,
+      "sha256": "313a806766f90cc2e192381b19e831adf159d846f534485a939ea8548b65abfe"
+    },
+    {
+      "path": "w0-child.SLDPRT",
+      "bytes": 72325,
+      "sha256": "17c547cf0a869add81be12e991531495d734da5ed00f25141993f9d106ef2f7d"
+    },
+    {
+      "path": "w1-parent-suppressed.SLDPRT",
+      "bytes": 61379,
+      "sha256": "6d95abf08bffbe010a6e8719ab9f718b08bd805ad72e90f1fd2d5b72ea4b14e9"
+    },
+    {
+      "path": "w2-folder-suppressed.SLDPRT",
+      "bytes": 52635,
+      "sha256": "616a2ea71ccf4e0c40ce1fe73cfb591a189d8d01b23b9dbe812eb82c6e9d04be"
+    },
+    {
+      "path": "w3-inactive-parent.SLDPRT",
+      "bytes": 118642,
+      "sha256": "2e9327903b3a178c8e3d6a0495cd257fd581f0835f3902d24a2367c6e8f10b20"
+    }
+  ]
+}
