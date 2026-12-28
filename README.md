@@ -82,6 +82,9 @@ order, folders, rollback and suppression in up to three configurations.
 Four original parts with [features of faces](verification/face-features-001/README.md)
 cover patterns, a mirror, a shell, merged faces and a derived part.
 
+Four original parts with [dimensions of features](verification/feature-dimensions-001/README.md)
+cover lengths, angles, sheet metal, a tapped hole and all types of tolerances.
+
 ## Start locally
 
 ```sh

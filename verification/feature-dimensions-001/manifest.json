@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "native_feature_dimension_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-28",
+  "description": "Original parts with dimensions of features, all types of tolerances and a tapped hole.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1326,
+      "sha256": "45cd0bf30fa728d55f71ffc892e7e851a0ebef9cf98fc30312b9cfbebf39a8c0"
+    },
+    {
+      "path": "dimensions.SLDPRT",
+      "bytes": 178646,
+      "sha256": "0423782f3066940b59977884a8acbfd40d0103bdf141c8bbdcf99a62e6a24143"
+    },
+    {
+      "path": "dimensions.jsonl",
+      "bytes": 6756,
+      "sha256": "7890a819e0eccfbe11da7c046c05cfae4bc074643b19dafc94c9fa94e71f50bf"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 9585,
+      "sha256": "1ea88ed88dd6ae97da4b56edb17f48c29b91e66e77f9b3b8995ac5b8e02d7592"
+    },
+    {
+      "path": "sheet.SLDPRT",
+      "bytes": 61283,
+      "sha256": "cff56767cdc0d57664493385a1c1a66f38519ab9483a21a3c7a01007c89f774b"
+    },
+    {
+      "path": "tolerances.SLDPRT",
+      "bytes": 144092,
+      "sha256": "a526e230450a10f38cb45d0f1189feb841fba549cc5e7b89969855adcaeb0f37"
+    },
+    {
+      "path": "wizard.SLDPRT",
+      "bytes": 97629,
+      "sha256": "cb0299109522c589d50208802f532c84b4c16be2e47b0a4616bec8f2845e570a"
+    }
+  ]
+}

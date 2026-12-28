@@ -1,0 +1,58 @@
+{"part": "dimensions", "configuration": "Second"}
+{"feature": "TwoSides", "dimension": "D1", "value": 0.012, "type": "length", "form": "distance", "tolerance": {"type": "symmetric", "lower": 0.0, "upper": 0.0002}}
+{"feature": "TwoSides", "dimension": "D2", "value": 0.007, "type": "length", "form": "distance"}
+{"feature": "TwoSides", "dimension": "D3", "value": 0.05235987755982988, "type": "angle"}
+{"feature": "Hub", "dimension": "D1", "value": 0.008, "type": "length", "form": "distance", "tolerance": {"type": "limit", "lower": -0.0004, "upper": 0.0005}}
+{"feature": "Blind", "dimension": "D1", "value": 0.009, "type": "length", "form": "distance", "tolerance": {"type": "basic", "lower": 0.0, "upper": 0.0}}
+{"feature": "Chamfer", "dimension": "D1", "value": 0.0015, "type": "length", "form": "distance"}
+{"feature": "Chamfer", "dimension": "D2", "value": 0.5235987755982988, "type": "angle"}
+{"feature": "Fillet", "dimension": "D1", "value": 0.0025, "type": "length", "form": "radius", "tolerance": {"type": "bilateral", "lower": -0.0001, "upper": 0.0003}}
+{"feature": "Revolve", "dimension": "D1", "value": 4.5, "type": "angle"}
+{"feature": "Offset", "dimension": "D1", "value": 0.025, "type": "length", "form": "distance"}
+{"part": "dimensions", "configuration": "Default"}
+{"feature": "TwoSides", "dimension": "D1", "value": 0.012, "type": "length", "form": "distance", "tolerance": {"type": "symmetric", "lower": 0.0, "upper": 0.0002}}
+{"feature": "TwoSides", "dimension": "D2", "value": 0.007, "type": "length", "form": "distance"}
+{"feature": "TwoSides", "dimension": "D3", "value": 0.05235987755982988, "type": "angle"}
+{"feature": "Hub", "dimension": "D1", "value": 0.006, "type": "length", "form": "distance", "tolerance": {"type": "limit", "lower": -0.0004, "upper": 0.0005}}
+{"feature": "Blind", "dimension": "D1", "value": 0.009, "type": "length", "form": "distance", "tolerance": {"type": "basic", "lower": 0.0, "upper": 0.0}}
+{"feature": "Chamfer", "dimension": "D1", "value": 0.0015, "type": "length", "form": "distance"}
+{"feature": "Chamfer", "dimension": "D2", "value": 0.5235987755982988, "type": "angle"}
+{"feature": "Fillet", "dimension": "D1", "value": 0.0025, "type": "length", "form": "radius", "tolerance": {"type": "bilateral", "lower": -0.0001, "upper": 0.0003}}
+{"feature": "Revolve", "dimension": "D1", "value": 4.5, "type": "angle"}
+{"feature": "Offset", "dimension": "D1", "value": 0.025, "type": "length", "form": "distance"}
+{"part": "sheet", "configuration": "Default"}
+{"feature": "SketchBend1", "dimension": "D1", "value": 0.005, "type": "length", "form": "radius"}
+{"feature": "SketchBend1", "dimension": "D4", "value": 1.0, "type": "angle"}
+{"feature": "SketchBend1", "dimension": "D1", "value": 0.005, "type": "length", "form": "radius"}
+{"feature": "SketchBend1", "dimension": "D4", "value": 1.0, "type": "angle"}
+{"part": "wizard", "configuration": "Default"}
+{"feature": "Block", "dimension": "D1", "value": 0.03, "type": "length", "form": "distance"}
+{"feature": "Sketch2", "dimension": "Tap Drill Dia.", "value": 0.005, "type": "length", "form": "diameter"}
+{"feature": "Sketch2", "dimension": "Tap Drill Depth", "value": 0.016, "type": "length", "form": "distance"}
+{"feature": "Sketch2", "dimension": "Thread Major Dia.", "value": 0.05079999999999991, "type": "length", "form": "diameter"}
+{"feature": "Sketch2", "dimension": "Thread Depth", "value": 0.031750000000000014, "type": "length", "form": "distance"}
+{"feature": "Sketch2", "dimension": "Near C'Sink Dia.", "value": 0.05841999999999999, "type": "length", "form": "diameter"}
+{"feature": "Sketch2", "dimension": "Near C'Sink Angle", "value": 2.0943951023931993, "type": "angle"}
+{"feature": "Sketch2", "dimension": "Drill Angle", "value": 0.0, "type": "angle"}
+{"feature": "Sketch2", "dimension": "Tap Drill Dia.", "value": 0.005, "type": "length", "form": "diameter"}
+{"feature": "Sketch2", "dimension": "Tap Drill Depth", "value": 0.016, "type": "length", "form": "distance"}
+{"feature": "Sketch2", "dimension": "Thread Major Dia.", "value": 0.05079999999999991, "type": "length", "form": "diameter"}
+{"feature": "Sketch2", "dimension": "Thread Depth", "value": 0.031750000000000014, "type": "length", "form": "distance"}
+{"feature": "Sketch2", "dimension": "Near C'Sink Dia.", "value": 0.05841999999999999, "type": "length", "form": "diameter"}
+{"feature": "Sketch2", "dimension": "Near C'Sink Angle", "value": 2.0943951023931993, "type": "angle"}
+{"feature": "Sketch2", "dimension": "Drill Angle", "value": 0.0, "type": "angle"}
+{"feature": "Fillet", "dimension": "D1", "value": 0.003, "type": "length", "form": "radius"}
+{"part": "tolerances", "configuration": "Default"}
+{"feature": "Plate", "dimension": "D1", "value": 0.01, "type": "length", "form": "distance"}
+{"feature": "T0", "dimension": "D1", "value": 0.002, "type": "length", "form": "distance"}
+{"feature": "T1", "dimension": "D1", "value": 0.003, "type": "length", "form": "distance", "tolerance": {"type": "basic", "lower": 0.0, "upper": 0.0}}
+{"feature": "T2", "dimension": "D1", "value": 0.004, "type": "length", "form": "distance", "tolerance": {"type": "bilateral", "lower": -1.2e-05, "upper": -4e-06}}
+{"feature": "T3", "dimension": "D1", "value": 0.005, "type": "length", "form": "distance", "tolerance": {"type": "limit", "lower": -1.2e-05, "upper": -4e-06}}
+{"feature": "T4", "dimension": "D1", "value": 0.006, "type": "length", "form": "distance", "tolerance": {"type": "symmetric", "lower": 0.0, "upper": -4e-06}}
+{"feature": "T5", "dimension": "D1", "value": 0.007, "type": "length", "form": "distance", "tolerance": {"type": "min", "lower": 0.0, "upper": 0.0}}
+{"feature": "T6", "dimension": "D1", "value": 0.008, "type": "length", "form": "distance", "tolerance": {"type": "max", "lower": 0.0, "upper": 0.0}}
+{"feature": "T7", "dimension": "D1", "value": 0.009000000000000001, "type": "length", "form": "distance", "tolerance": {"type": "fit", "lower": 0.0, "upper": 0.0, "hole_fit": "H7", "shaft_fit": "g6"}}
+{"feature": "T8", "dimension": "D1", "value": 0.01, "type": "length", "form": "distance", "tolerance": {"type": "fit with tolerance", "lower": -1.4e-05, "upper": -5e-06, "hole_fit": "H7", "shaft_fit": "g6"}}
+{"feature": "T9", "dimension": "D1", "value": 0.011000000000000001, "type": "length", "form": "distance", "tolerance": {"type": "fit tolerance only", "lower": -1.7000000000000003e-05, "upper": -6e-06, "hole_fit": "H7", "shaft_fit": "g6"}}
+{"feature": "T10", "dimension": "D1", "value": 0.012, "type": "length", "form": "distance", "tolerance": {"type": "block", "lower": 0.0, "upper": 0.0}}
+{"feature": "T11", "dimension": "D1", "value": 0.013, "type": "length", "form": "distance", "tolerance": {"type": "general", "lower": 0.0, "upper": 0.0}}
