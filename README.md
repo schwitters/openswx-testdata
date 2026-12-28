@@ -79,6 +79,9 @@ types, suppression, alignment, values and limits in two configurations.
 Fifteen original parts with [feature trees](verification/features-001/README.md) cover
 order, folders, rollback and suppression in up to three configurations.
 
+Four original parts with [features of faces](verification/face-features-001/README.md)
+cover patterns, a mirror, a shell, merged faces and a derived part.
+
 ## Start locally
 
 ```sh

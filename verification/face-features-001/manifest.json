@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "native_face_feature_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-28",
+  "description": "Original parts with faces from patterns, mirrors, shells, merged faces and a derived part.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1094,
+      "sha256": "4d262d939d23967c1228c78e2b6f1a2ef155973c68fb9ef60c7ac0d4dc52b17e"
+    },
+    {
+      "path": "derived.SLDPRT",
+      "bytes": 127591,
+      "sha256": "9d2a6cc1cbe1414c3e678fe15f58d59c89d6d89a5048c1f8a6efee3884b68a4c"
+    },
+    {
+      "path": "faces.jsonl",
+      "bytes": 3997,
+      "sha256": "32b18e0c19ada2bb01fd7d48edc3c87e251276008665efdb3e5692b241005428"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 7975,
+      "sha256": "9906d560e2515c68c621573a224e667dfb2b01199c96256a827e52f792e45ad9"
+    },
+    {
+      "path": "merged-split.SLDPRT",
+      "bytes": 69123,
+      "sha256": "f80035b886122857ed70b934d17a620629c4764041de3dd9e04cface0d9d1bf1"
+    },
+    {
+      "path": "patterns.SLDPRT",
+      "bytes": 113401,
+      "sha256": "00bf618a56b95ef360759c92e8ea70df634bc7fb80b83988ab8f64b24ca2572b"
+    },
+    {
+      "path": "shell.SLDPRT",
+      "bytes": 89116,
+      "sha256": "0e09ac18348c4eb6e97dc76718fca00a3a43d1e1ed85876a3ace64d74d97fb51"
+    }
+  ]
+}
