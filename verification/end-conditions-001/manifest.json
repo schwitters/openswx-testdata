@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "native_end_condition_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "Original parts with extruded bosses and cuts of different end conditions.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 988,
+      "sha256": "e1e1ca0207db89e089b7f2c6074162b6b6ff7a9e7d3f0849985f66188d2b13fa"
+    },
+    {
+      "path": "ends.SLDPRT",
+      "bytes": 203990,
+      "sha256": "b8d30d80b783dff81f70d33269d1259542620f25f7857c18e15007434eaa8692"
+    },
+    {
+      "path": "ends.jsonl",
+      "bytes": 1697,
+      "sha256": "49d4ea74ac89d32250dff631174c5d05d5a8211645ee904bb33f4ec747fa459b"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 10283,
+      "sha256": "d26cb8869b896ffaa32852a898f298c3fdd1fc0ecf0a4d15354d2f8ccb57fc6e"
+    },
+    {
+      "path": "sides.SLDPRT",
+      "bytes": 71135,
+      "sha256": "2755663e426f985a35e237f4a3bc6f05e598d554f08fb8eb9e763c6acce3ce35"
+    }
+  ]
+}

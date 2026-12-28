@@ -88,6 +88,9 @@ cover lengths, angles, sheet metal, a tapped hole and all types of tolerances.
 An original part of [sheet metal](verification/sheet-metal-thickness-001/README.md)
 has a different thickness in each of its two configurations.
 
+Two original parts with [end conditions of extrusions](verification/end-conditions-001/README.md)
+cover bosses and cuts with one and two directions.
+
 ## Start locally
 
 ```sh
