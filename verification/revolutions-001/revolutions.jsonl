@@ -1,0 +1,15 @@
+{"feature": "Blind", "end": "blind", "second_end": null, "reversed": false, "type": 0}
+{"feature": "BlindReversed", "end": "blind", "second_end": null, "reversed": true, "type": 0}
+{"feature": "Full", "end": "blind", "second_end": null, "reversed": false, "type": 0}
+{"feature": "FullReversed", "end": "blind", "second_end": null, "reversed": true, "type": 0}
+{"feature": "Mid", "end": "mid plane", "second_end": null, "reversed": false, "type": 1}
+{"feature": "Two", "end": "blind", "second_end": "blind", "reversed": false, "type": 2}
+{"feature": "TwoReversed", "end": "blind", "second_end": "blind", "reversed": true, "type": 2}
+{"feature": "Surface", "end": "up to surface", "second_end": null, "reversed": false, "type": -1}
+{"feature": "SurfaceReversed", "end": "up to surface", "second_end": null, "reversed": true, "type": -1}
+{"feature": "Vertex", "end": "up to vertex", "second_end": null, "reversed": false, "type": -1}
+{"feature": "Offset", "end": "offset from surface", "second_end": null, "reversed": false, "type": -1}
+{"feature": "CutReversed", "end": "blind", "second_end": null, "reversed": true, "type": 0}
+{"feature": "CutMid", "end": "mid plane", "second_end": null, "reversed": false, "type": 1}
+{"feature": "CutTwo", "end": "blind", "second_end": "blind", "reversed": false, "type": 2}
+{"feature": "CutFull", "end": "blind", "second_end": null, "reversed": false, "type": 0}

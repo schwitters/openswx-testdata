@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_revolution_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "Original part with revolutions of different end conditions.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 899,
+      "sha256": "1e3af247a6ec7e3a0cd75b123ba6406ca9203de0035bb69e960831d4bb9b84ad"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 10178,
+      "sha256": "d37af31766a768b9735ba528c2a3380841c7152d1dde6ff5a64736714f0c509f"
+    },
+    {
+      "path": "revolutions.SLDPRT",
+      "bytes": 154896,
+      "sha256": "722a1cbc6a06fd10ed7ef4002605fb53edbe5dd10076ca123256de600fc2eae3"
+    },
+    {
+      "path": "revolutions.jsonl",
+      "bytes": 1398,
+      "sha256": "775875fffd4b0a490bc154238a95072843a0e831a5914c67354d599e3e974d8c"
+    }
+  ]
+}

@@ -94,6 +94,9 @@ cover bosses and cuts with one and two directions.
 An original part with [end conditions of holes](verification/hole-end-conditions-001/README.md)
 covers seven end conditions of the hole wizard.
 
+An original part with [revolutions](verification/revolutions-001/README.md) covers
+their end conditions and directions.
+
 ## Start locally
 
 ```sh
