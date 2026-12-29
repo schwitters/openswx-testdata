@@ -7,7 +7,7 @@ No customer or third-party geometry was used.
 | File | Contents |
 | --- | --- |
 | `sketches` | Sketches with lines, circles, arcs, ellipses, splines, a parabola, a text, a slot, a pattern, construction lines, points and a deleted line, on planes and on faces of a body |
-| `sketches.jsonl` | For each plane sketch the curves and the placed points that the API reports, in metres, and the first 12 numbers of `ModelToSketchTransform`: rotation and translation |
+| `sketches.jsonl` | For each plane sketch the curves and the placed points that the API reports, in metres, and the first 12 numbers of `ModelToSketchTransform`: rotation and translation. Also the dimensions and the relations (`swConstraintType_e`) with the points and curves that they refer to. A `null` is geometry that the API does not list among the points and curves of the sketch |
 
 The direction of an arc is 1 if it is counterclockwise, else -1.
 
