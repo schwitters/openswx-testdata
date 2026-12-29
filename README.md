@@ -91,6 +91,9 @@ has a different thickness in each of its two configurations.
 Two original parts with [end conditions of extrusions](verification/end-conditions-001/README.md)
 cover bosses and cuts with one and two directions.
 
+An original part with [end conditions of holes](verification/hole-end-conditions-001/README.md)
+covers seven end conditions of the hole wizard.
+
 ## Start locally
 
 ```sh

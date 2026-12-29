@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_hole_end_condition_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "Original part with hole wizard holes of different end conditions.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 749,
+      "sha256": "85d33f84d4f238ee692596cf05c83a37ff885f107bcf8aaeee039d739967b79a"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 10390,
+      "sha256": "99902bf0fc7018b50dd4000a21abe83399f3ccc2510c1d9d9f0f7eb0763c96dd"
+    },
+    {
+      "path": "holes.SLDPRT",
+      "bytes": 225628,
+      "sha256": "b545ff24f0b9afce73bf040f13a3866b03be019c43fc93cd5a708d66a9de8e8c"
+    },
+    {
+      "path": "holes.jsonl",
+      "bytes": 666,
+      "sha256": "7ccc3f9e73218d24cd658f5af2d9c61f897af938b7ebaf894410f93e035a4bd8"
+    }
+  ]
+}

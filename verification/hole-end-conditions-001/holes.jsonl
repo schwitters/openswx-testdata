@@ -1,0 +1,14 @@
+{"feature": "DrillBlind", "end": "blind"}
+{"feature": "DrillBlind2", "end": "blind"}
+{"feature": "DrillThrough", "end": "through all"}
+{"feature": "DrillNext", "end": "through next"}
+{"feature": "TapBlind", "end": "blind"}
+{"feature": "TapThrough", "end": "through all"}
+{"feature": "TapNext", "end": "through next"}
+{"feature": "BoreBlind", "end": "blind"}
+{"feature": "BoreThrough", "end": "through all"}
+{"feature": "DrillToFace", "end": "up to surface"}
+{"feature": "DrillToVertex", "end": "up to vertex"}
+{"feature": "DrillOffset", "end": "offset from surface"}
+{"feature": "DrillUpToNext", "end": "up to next"}
+{"feature": "TapToFace", "end": "up to surface"}
