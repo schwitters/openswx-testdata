@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_extrusion_reference_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "An original part with extruded bosses and cuts that refer to faces, planes and points.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1108,
+      "sha256": "e85173bf05544b1211bb25e82c6917810186380bc07e562014c77d7ea8819d74"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 14008,
+      "sha256": "35ef3633a095a0ac89d18040b01acad22d4e7fb06bfddb82483b1a080d582422"
+    },
+    {
+      "path": "references.SLDPRT",
+      "bytes": 211532,
+      "sha256": "b00d8a87db02933e0af26ee49da1e57171b7f08a493dac9660db04eae6608c36"
+    },
+    {
+      "path": "references.jsonl",
+      "bytes": 1616,
+      "sha256": "64537591560f3fb28c4f80a88b4f8b4b12a1c8ba208fe551a7f7274991eea37c"
+    }
+  ]
+}

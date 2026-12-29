@@ -94,6 +94,9 @@ cover bosses and cuts with one and two directions.
 An original part with [start conditions of extrusions](verification/start-conditions-001/README.md)
 contains bosses and cuts that start at the sketch, an offset, a face or a vertex.
 
+An original part with [references of extrusions](verification/extrusion-references-001/README.md)
+contains bosses and cuts that start or end at faces, planes, vertices and sketch points.
+
 An original part with [end conditions of holes](verification/hole-end-conditions-001/README.md)
 covers seven end conditions of the hole wizard.
 

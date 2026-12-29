@@ -1,0 +1,16 @@
+{"feature": "ToWall", "place": "end", "kind": "face", "reference": "Wall", "point": null}
+{"feature": "ToPost", "place": "end", "kind": "face", "reference": "Post", "point": null}
+{"feature": "ToCopy", "place": "end", "kind": "face", "reference": "Pattern", "point": null}
+{"feature": "ToPlane", "place": "end", "kind": "plane", "reference": "Offset Plane", "point": null}
+{"feature": "ToVertex", "place": "end", "kind": "vertex", "reference": null, "point": [0.005, 0.09, 0.03]}
+{"feature": "ToPoint", "place": "end", "kind": "sketch point", "reference": "Point Sketch", "point": [0.2, 0.0, -0.019]}
+{"feature": "OffsetWall", "place": "end", "kind": "face", "reference": "Wall", "point": null}
+{"feature": "OffsetPlane", "place": "end", "kind": "plane", "reference": "Offset Plane", "point": null}
+{"feature": "FromPlane", "place": "start", "kind": "plane", "reference": "Offset Plane", "point": null}
+{"feature": "FromPoint", "place": "start", "kind": "sketch point", "reference": "Point Sketch", "point": [0.2, 0.0, -0.019]}
+{"feature": "FromPostToWall", "place": "end", "kind": "face", "reference": "Wall", "point": null}
+{"feature": "FromPostToWall", "place": "start", "kind": "face", "reference": "Post", "point": null}
+{"feature": "BothRefs", "place": "end", "kind": "face", "reference": "Wall", "point": null}
+{"feature": "BothRefs", "place": "second end", "kind": "face", "reference": "Pocket", "point": null}
+{"feature": "CutToPocket", "place": "end", "kind": "face", "reference": "Pocket", "point": null}
+{"feature": "CutOffsetBottom", "place": "end", "kind": "face", "reference": "Plate", "point": null}
