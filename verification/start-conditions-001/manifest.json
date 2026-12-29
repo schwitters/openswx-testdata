@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_start_condition_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "An original part with extruded bosses and cuts of different start conditions.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 968,
+      "sha256": "57f93f2dd44556506fd96beae02c21d3396edd41313013d9b3c8630e29015a06"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 10316,
+      "sha256": "082fb584269211c5fa393c60e8a77defac31151b9f49d0fbc654e0ad53379d82"
+    },
+    {
+      "path": "starts.SLDPRT",
+      "bytes": 193613,
+      "sha256": "166eba3a25c39ee1f452602b78d51e96385b9b4a52cf9415021d392dda04012b"
+    },
+    {
+      "path": "starts.jsonl",
+      "bytes": 1605,
+      "sha256": "ecab11d32e1d111e6a528b7365186dc59a9434152e3ac18b4183be0ed602a9c1"
+    }
+  ]
+}

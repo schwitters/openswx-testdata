@@ -13,7 +13,7 @@ DATA = ROOT / 'verification/end-conditions-001'
 
 
 def reference():
-    """Returns the ends of the features of each part."""
+    """Returns the ends and the start of the features of each part."""
     result = {}
     for line in (DATA / 'ends.jsonl').read_text('utf-8').splitlines():
         entry = json.loads(line)
@@ -22,7 +22,8 @@ def reference():
         else:
             features[entry['feature']] = [
                 entry['end'], entry['second_end'] or '-',
-                'reversed' if entry['reversed'] else '-']
+                'reversed' if entry['reversed'] else '-',
+                entry['start']]
     return result
 
 
@@ -68,7 +69,7 @@ class EndConditionsTest(unittest.TestCase):
             with self.subTest(part=part):
                 found = read(os.environ['OPENSWX_SWX_FEATURES'],
                              DATA / f'{part}.SLDPRT')
-                self.assertEqual({name: fields[:3]
+                self.assertEqual({name: fields[:3] + fields[4:5]
                                   for name, fields in found.items()}, expected)
                 # For a boss, the side has no meaning.
                 self.assertEqual([name for name, fields in found.items()

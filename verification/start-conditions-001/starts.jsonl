@@ -1,0 +1,18 @@
+{"feature": "Plate", "start": "sketch plane", "offset": null, "offset_reversed": null}
+{"feature": "Wall", "start": "sketch plane", "offset": null, "offset_reversed": null}
+{"feature": "Post", "start": "sketch plane", "offset": null, "offset_reversed": null}
+{"feature": "BossPlane", "start": "sketch plane", "offset": null, "offset_reversed": null}
+{"feature": "BossOffset", "start": "offset", "offset": 0.001, "offset_reversed": false}
+{"feature": "BossOffsetFlip", "start": "offset", "offset": 0.001, "offset_reversed": true}
+{"feature": "BossTwoOffset", "start": "offset", "offset": 0.002, "offset_reversed": false}
+{"feature": "BossMidOffset", "start": "offset", "offset": 0.002, "offset_reversed": true}
+{"feature": "BossSurface", "start": "surface", "offset": null, "offset_reversed": null}
+{"feature": "BossVertex", "start": "vertex", "offset": null, "offset_reversed": null}
+{"feature": "BossTwoSurface", "start": "surface", "offset": null, "offset_reversed": null}
+{"feature": "CutPlane", "start": "sketch plane", "offset": null, "offset_reversed": null}
+{"feature": "CutOffset", "start": "offset", "offset": 0.001, "offset_reversed": false}
+{"feature": "CutOffsetFlip", "start": "offset", "offset": 0.001, "offset_reversed": true}
+{"feature": "CutThroughOffset", "start": "offset", "offset": 0.001, "offset_reversed": false}
+{"feature": "CutThroughOffsetFlip", "start": "offset", "offset": 0.001, "offset_reversed": true}
+{"feature": "CutSurface", "start": "surface", "offset": null, "offset_reversed": null}
+{"feature": "CutVertex", "start": "vertex", "offset": null, "offset_reversed": null}

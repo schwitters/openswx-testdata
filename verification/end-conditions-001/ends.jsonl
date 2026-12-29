@@ -1,22 +1,22 @@
 {"part": "ends"}
-{"feature": "Plate", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "Wall", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "Post", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "BossBlind", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "BossReverse", "end": "blind", "second_end": null, "reversed": true}
-{"feature": "BossMid", "end": "mid plane", "second_end": null, "reversed": false}
-{"feature": "BossTwo", "end": "blind", "second_end": "blind", "reversed": false}
-{"feature": "BossVertex", "end": "up to vertex", "second_end": null, "reversed": false}
-{"feature": "BossSurface", "end": "up to surface", "second_end": null, "reversed": false}
-{"feature": "BossOffset", "end": "offset from surface", "second_end": null, "reversed": false}
-{"feature": "BossStart", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "CutBlind", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "CutThrough", "end": "through all", "second_end": null, "reversed": false}
-{"feature": "CutNext", "end": "through next", "second_end": null, "reversed": false}
-{"feature": "CutBoth", "end": "through all both", "second_end": null, "reversed": false}
-{"feature": "CutTwo", "end": "through all", "second_end": "blind", "reversed": false}
-{"feature": "CutTwoThrough", "end": "blind", "second_end": "through all", "reversed": false}
+{"feature": "Plate", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "Wall", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "Post", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossBlind", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossReverse", "end": "blind", "second_end": null, "reversed": true, "start": "sketch plane"}
+{"feature": "BossMid", "end": "mid plane", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossTwo", "end": "blind", "second_end": "blind", "reversed": false, "start": "sketch plane"}
+{"feature": "BossVertex", "end": "up to vertex", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossSurface", "end": "up to surface", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossOffset", "end": "offset from surface", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossStart", "end": "blind", "second_end": null, "reversed": false, "start": "offset"}
+{"feature": "CutBlind", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "CutThrough", "end": "through all", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "CutNext", "end": "through next", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "CutBoth", "end": "through all both", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "CutTwo", "end": "through all", "second_end": "blind", "reversed": false, "start": "sketch plane"}
+{"feature": "CutTwoThrough", "end": "blind", "second_end": "through all", "reversed": false, "start": "sketch plane"}
 {"part": "sides"}
-{"feature": "Plate", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "CutOutside", "end": "blind", "second_end": null, "reversed": false}
-{"feature": "BossNext", "end": "up to next", "second_end": null, "reversed": true}
+{"feature": "Plate", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "CutOutside", "end": "blind", "second_end": null, "reversed": false, "start": "sketch plane"}
+{"feature": "BossNext", "end": "up to next", "second_end": null, "reversed": true, "start": "sketch plane"}

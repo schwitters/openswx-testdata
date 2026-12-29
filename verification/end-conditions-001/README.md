@@ -8,9 +8,10 @@ No customer or third-party geometry was used.
 | --- | --- |
 | `ends` | Bosses and cuts with most of the end conditions, a reversed one, some with two directions and one that starts at an offset |
 | `sides` | `CutOutside` removes what is outside of its sketch. `BossNext` reaches up to the next face |
-| `ends.jsonl` | The end conditions as reported by the API: a line per part, followed by a line per feature |
+| `ends.jsonl` | The start and end conditions as reported by the API: a line per part, followed by a line per feature |
 
-The end conditions are those of `IExtrudeFeatureData2::GetEndCondition`. The API
+The end conditions are those of `IExtrudeFeatureData2::GetEndCondition`, the start
+conditions those of `FromType`. The API
 does not report which side a cut removes.
 
 Set `OPENSWX_SWX_FEATURES` to the program `swx_features` of openswx to compare

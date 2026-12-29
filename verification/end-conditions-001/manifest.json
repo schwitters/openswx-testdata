@@ -14,8 +14,8 @@
   "artifacts": [
     {
       "path": "README.md",
-      "bytes": 988,
-      "sha256": "e1e1ca0207db89e089b7f2c6074162b6b6ff7a9e7d3f0849985f66188d2b13fa"
+      "bytes": 1040,
+      "sha256": "d9bcb54e5b0c5a1f6508b5b286902376f468acfccb068c55ce03f12b01fe8925"
     },
     {
       "path": "ends.SLDPRT",
@@ -24,8 +24,8 @@
     },
     {
       "path": "ends.jsonl",
-      "bytes": 1697,
-      "sha256": "49d4ea74ac89d32250dff631174c5d05d5a8211645ee904bb33f4ec747fa459b"
+      "bytes": 2191,
+      "sha256": "0e8f978d6f07dce5dd5a2be143e4992b58806c1539b65a60292161385bd7a834"
     },
     {
       "path": "generate.cs",
