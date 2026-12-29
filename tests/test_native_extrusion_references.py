@@ -70,6 +70,41 @@ class ExtrusionReferencesTest(unittest.TestCase):
                 for value, wanted in zip(found[key][1] or [], point or []):
                     self.assertAlmostEqual(value, wanted, places=9)
 
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'swx_features not configured')
+    def test_live_faces(self):
+        """Each reference to a face finds this face in the body."""
+        output = subprocess.run(
+            [os.environ['OPENSWX_SWX_FEATURES'], '--json',
+             str(DATA / 'references.SLDPRT')],
+            capture_output=True, text=True, encoding='utf-8')
+        self.assertEqual(output.returncode, 0, output.stderr)
+        configuration, = json.loads(output.stdout)['files'][0][
+            'configurations']
+        features = {feature['name']: feature
+                    for feature in configuration['features']}
+        found = {}
+        for line in (DATA / 'references.jsonl').read_text(
+                'utf-8').splitlines():
+            entry = json.loads(line)
+            key = entry['feature'], entry['place']
+            stored = features[key[0]]['extrusion'][
+                key[1].replace(' ', '_') + '_reference']
+            with self.subTest(key=key):
+                self.assertEqual(stored['face'] is not None,
+                                 entry['kind'] == 'face')
+                if stored['face']:
+                    self.assertEqual(stored['face'][0]['feature'],
+                                     features[entry['reference']]['id'])
+                    found[key], = stored['nodes']
+        # The generator has selected five faces, some of them several times.
+        self.assertEqual(len(set(found.values())), 5)
+        for same in ((('ToWall', 'end'), ('OffsetWall', 'end'),
+                      ('FromPostToWall', 'end'), ('BothRefs', 'end')),
+                     (('ToPost', 'end'), ('FromPostToWall', 'start')),
+                     (('BothRefs', 'second end'), ('CutToPocket', 'end'))):
+            self.assertEqual(len({found[key] for key in same}), 1)
+
 
 if __name__ == '__main__':
     unittest.main()
