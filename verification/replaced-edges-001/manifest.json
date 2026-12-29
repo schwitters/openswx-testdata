@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "native_replaced_edge_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-30",
+  "description": "Original parts with fillets and chamfers of edges, faces and a vertex.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1747,
+      "sha256": "9a149a2af9019b7e3c7bd32c3bf824cc0b893bfed4036bd23b49e8ed6329c1c2"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 14129,
+      "sha256": "8ee43ba97f2ddd3d6060a10209efc47554445cb1817d0eae5164d3ca39264e0c"
+    },
+    {
+      "path": "fillets.SLDPRT",
+      "bytes": 132010,
+      "sha256": "5bedceaa41026b6b0ea536e55c3c91c15b10e6d0a49067006d81c058199617a7"
+    },
+    {
+      "path": "blends.SLDPRT",
+      "bytes": 124636,
+      "sha256": "38b01a1f31304eda19434ba9bbd0f1a84caf0ca1087ad176748ff86d24d27258"
+    },
+    {
+      "path": "chamfers.SLDPRT",
+      "bytes": 120027,
+      "sha256": "a84e353c45b24e95dcf700de6f85aee32c7d3f9994a8353fad617390df629505"
+    },
+    {
+      "path": "edges.jsonl",
+      "bytes": 4720,
+      "sha256": "8a8a8bd7ca202fcae7f932c41a25821a76e2a7c0ba76f3fdbb897295c8673999"
+    }
+  ]
+}

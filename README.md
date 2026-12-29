@@ -97,6 +97,9 @@ contains bosses and cuts that start at the sketch, an offset, a face or a vertex
 An original part with [references of extrusions](verification/extrusion-references-001/README.md)
 contains bosses and cuts that start or end at faces, planes, vertices and sketch points.
 
+Original parts with [fillets and chamfers](verification/replaced-edges-001/README.md)
+replace edges that were selected directly, through a face, or as a smooth continuation.
+
 An original part with [end conditions of holes](verification/hole-end-conditions-001/README.md)
 covers seven end conditions of the hole wizard.
 
