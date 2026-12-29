@@ -104,7 +104,8 @@ An original part with [revolutions](verification/revolutions-001/README.md) cove
 their end conditions and directions.
 
 An original part with [sketches](verification/sketch-geometry-001/README.md) covers
-their curves, points, positions, dimensions and relations.
+their curves, points, positions, dimensions and relations. Another one has
+[splines, texts and 3D sketches](verification/sketch-curves-001/README.md).
 
 ## Start locally
 

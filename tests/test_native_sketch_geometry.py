@@ -12,8 +12,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'verification/sketch-geometry-001'
 DIGITS = 9
-# swx_features lists these curves without their shape.
-UNREAD = {'parabola': 'parabola', 'spline': 'spline', 'text': 'other'}
+# The reference has no shape of these curves. See test_native_sketch_curves.py.
+WITHOUT_SHAPE = {'parabola', 'spline', 'text'}
 # Of swConstraintType_e
 RELATIONS = {1: 'distance', 2: 'angle', 4: 'horizontal', 5: 'vertical',
              6: 'tangent', 7: 'parallel', 8: 'perpendicular', 9: 'coincident',
@@ -34,8 +34,8 @@ def line(construction, start, end):
 def reference_curve(curve):
     """Returns a curve of the API in a form that can be compared."""
     construction, kind = curve['construction'], curve['type']
-    if kind in UNREAD:
-        return construction, 'unread', UNREAD[kind]
+    if kind in WITHOUT_SHAPE:
+        return construction, kind
     point = {k: rounded(v) for k, v in curve.items() if isinstance(v, list)}
     if kind == 'line':
         return line(construction, point['start'], point['end'])
@@ -123,8 +123,8 @@ def reference():
 def read_curve(construction, kind, *fields):
     """Returns a curve of swx_features in a form that can be compared."""
     construction = construction == 'construction'
-    if kind == 'unread':
-        return construction, kind, *fields
+    if kind == 'unread' or kind in WITHOUT_SHAPE:
+        return construction, kind
     values = [f if f.endswith('clockwise') else rounded(f.split(' '))
               for f in fields]
     if kind == 'line':

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_sketch_curves_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "Original part with splines, texts and 3D sketches.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1150,
+      "sha256": "a0184bef7ff68b62c566376807de98a980c7418629b25197ec62b00ff42591a3"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 17010,
+      "sha256": "ddb8bb97a388f186f2a0e6a1bf3846d72591dbadaf4ea5fbcd0dbfbfb55e03b6"
+    },
+    {
+      "path": "curves.SLDPRT",
+      "bytes": 128539,
+      "sha256": "66e0ad4693470724bbf21af2f9b46e33248d5762aa84c12facc09d531045aa46"
+    },
+    {
+      "path": "curves.jsonl",
+      "bytes": 21550,
+      "sha256": "134b09f4fda00d4a0ce33e7a5117f28409be74c98dcb88f86e6388531e86847d"
+    }
+  ]
+}
