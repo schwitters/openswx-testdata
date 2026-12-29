@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_sketch_geometry_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-29",
+  "description": "Original part with sketches of different curves on planes and faces.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 938,
+      "sha256": "3da93e6bc30c8f00088d8c14f07d7a934881aa0365d87faf0aa8ec995df59994"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 14720,
+      "sha256": "4734b22abb03a928a9fcd3220d07b0a1296e8cf204ff7930f5faed437ceb55fe"
+    },
+    {
+      "path": "sketches.SLDPRT",
+      "bytes": 85319,
+      "sha256": "238018618e7688651a07eca864092d86155b0fc35a231ed25a69c778b0725e13"
+    },
+    {
+      "path": "sketches.jsonl",
+      "bytes": 10783,
+      "sha256": "dcecdd21afebd488c5df23d69b61b728798b88cf01b0fdcf08864749b433d321"
+    }
+  ]
+}

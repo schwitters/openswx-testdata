@@ -103,6 +103,9 @@ covers seven end conditions of the hole wizard.
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 
+An original part with [sketches](verification/sketch-geometry-001/README.md) covers
+their curves, points and positions.
+
 ## Start locally
 
 ```sh
