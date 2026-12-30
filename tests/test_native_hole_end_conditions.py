@@ -11,6 +11,15 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'verification/hole-end-conditions-001'
 
+# What generate.cs selected: a face of the block that the hole is in, or the
+# vertex of the block at this place.
+REFERENCES = {
+    'DrillToFace': ['block', '-'],
+    'DrillToVertex': ['-', '0.5 0 0'],
+    'DrillOffset': ['block', '-'],
+    'TapToFace': ['block', '-'],
+}
+
 
 def reference():
     """Returns the end of each hole."""
@@ -39,6 +48,27 @@ def read(program, path):
     return result
 
 
+def read_references(program, path):
+    """Returns the feature and the point at the end of each hole.
+
+    The feature is 'block' if it is the last block in front of the hole.
+    """
+    output = subprocess.run([program, '--dimensions', str(path)],
+                            capture_output=True, text=True, encoding='utf-8',
+                            check=True)
+    result = {}
+    for line in output.stdout.splitlines():
+        kind, *fields = line.split('\t')
+        if kind == 'feature':
+            feature = fields[1]
+            if feature.startswith('Block'):
+                block = fields[0]
+        elif kind == 'reference' and not feature.startswith('Block'):
+            made_by = 'block' if fields[2] == block else fields[2]
+            result[feature] = [made_by, fields[3]]
+    return result
+
+
 class HoleEndConditionsTest(unittest.TestCase):
     def test_original_artifacts(self):
         manifest = json.loads((DATA / 'manifest.json').read_text('utf-8'))
@@ -57,6 +87,12 @@ class HoleEndConditionsTest(unittest.TestCase):
     def test_live_ends(self):
         self.assertEqual(read(os.environ['OPENSWX_SWX_FEATURES'],
                               DATA / 'holes.SLDPRT'), reference())
+
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'swx_features not configured')
+    def test_live_references(self):
+        self.assertEqual(read_references(os.environ['OPENSWX_SWX_FEATURES'],
+                                         DATA / 'holes.SLDPRT'), REFERENCES)
 
 
 if __name__ == '__main__':

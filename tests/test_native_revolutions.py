@@ -11,6 +11,15 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'verification/revolutions-001'
 
+# What generate.cs selected: a face of the wall, which is the first feature, or
+# the vertex at this place.
+REFERENCES = {
+    'Surface': ['Wall', '-'],
+    'SurfaceReversed': ['Wall', '-'],
+    'Vertex': ['-', '0 0.05 0.6'],
+    'Offset': ['Wall', '-'],
+}
+
 
 def reference():
     """Returns the ends and the direction of each revolution."""
@@ -41,6 +50,22 @@ def read(program, path):
     return result
 
 
+def read_references(program, path):
+    """Returns the feature and the point at the end of each revolution."""
+    output = subprocess.run([program, '--dimensions', str(path)],
+                            capture_output=True, text=True, encoding='utf-8',
+                            check=True)
+    names = {'-': '-'}
+    result = {}
+    for line in output.stdout.splitlines():
+        kind, *fields = line.split('\t')
+        if kind == 'feature':
+            feature = names[fields[0]] = fields[1]
+        elif kind == 'reference':
+            result[feature] = [names[fields[2]], fields[3]]
+    return result
+
+
 class RevolutionsTest(unittest.TestCase):
     def test_original_artifacts(self):
         manifest = json.loads((DATA / 'manifest.json').read_text('utf-8'))
@@ -59,6 +84,13 @@ class RevolutionsTest(unittest.TestCase):
     def test_live_revolutions(self):
         self.assertEqual(read(os.environ['OPENSWX_SWX_FEATURES'],
                               DATA / 'revolutions.SLDPRT'), reference())
+
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'swx_features not configured')
+    def test_live_references(self):
+        self.assertEqual(read_references(os.environ['OPENSWX_SWX_FEATURES'],
+                                         DATA / 'revolutions.SLDPRT'),
+                         REFERENCES)
 
 
 if __name__ == '__main__':
