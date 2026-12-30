@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 openswx contributors
-"""Original parts with drafts, walls and axes of extrusions and revolutions."""
+"""Original parts with attributes of extrusions and revolutions."""
 import hashlib
 import json
 import math
@@ -87,6 +87,7 @@ class ExtrusionAttributesTest(unittest.TestCase):
     def check(self, features, feature, entry):
         is_revolution = 'revolution' in feature
         values = feature['revolution' if is_revolution else 'extrusion']
+        self.check_contours(features, feature, entry)
         if not entry['name'].startswith('Cut'):
             self.assertEqual(values['merges_result'], entry['merge'])
         self.assert_same([values['thin_wall'][key] for key in
@@ -98,6 +99,21 @@ class ExtrusionAttributesTest(unittest.TestCase):
         for name in ('draft', 'second_draft'):
             self.assert_same([values[name]['type'], values[name]['angle']],
                              expected_draft(entry, name))
+
+    def check_contours(self, features, feature, entry):
+        # The sketch of some features cannot be read.
+        if 'sketches' not in feature:
+            self.assertEqual(entry['contours'], 0)
+            return
+        sketch, = feature['sketches']
+        sketches = {f['id']: f['sketch'] for f in features.values()
+                    if 'sketch' in f}
+        selection = sketches[sketch['id']]['contour_selection']
+        self.assertEqual(selection['type'],
+                         'contours' if entry['contours'] else 'whole sketch')
+        # Each selection of these parts goes around the first square.
+        self.assertEqual(selection['contours'],
+                         [{'curves': [1, 0, 3, 2]}] * entry['contours'])
 
     def check_axis(self, features, axis, expected):
         start, end = expected['from'], expected['to']
