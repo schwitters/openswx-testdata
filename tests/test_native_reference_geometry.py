@@ -48,6 +48,8 @@ POINTS = {2: 'along curve', 3: 'center of edge', 4: 'center of face',
           5: 'projection', 6: 'intersection'}
 # Their only direction is parallel to the y axis of the part.
 UNREADABLE_SYSTEMS = {'XVertical', 'ZVertical'}
+# AlongEvenly made these, too. Only the first point has the reference.
+POINTS_WITHOUT_PARENT = {'Point9', 'Point10'}
 
 
 def reference(part, kind):
@@ -60,6 +62,19 @@ def reference(part, kind):
         if file == part and entry.get('type') == kind:
             result.append(entry)
     return result
+
+
+def selections(entry):
+    """Returns what the feature was made from, in no certain order."""
+    if entry['name'] in POINTS_WITHOUT_PARENT:
+        return []
+    if entry['type'] != 'CoordSys':
+        return entry['selections']
+    result = []
+    for key in ('origin', 'x', 'y', 'z'):
+        value = entry.get(key) or []
+        result += value if isinstance(value, list) else [value]
+    return [s for s in result if s]
 
 
 def read(part):
@@ -160,6 +175,40 @@ class ReferenceGeometryTest(unittest.TestCase):
                     self.assert_near(system['y_axis'], transform[3:6])
                     self.assert_near(system['z_axis'], transform[6:9])
                     self.assert_near(system['origin'], transform[9:12])
+
+
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'swx_features not configured')
+    def test_live_parents(self):
+        for part, kind in (('planes', 'RefPlane'), ('axes', 'RefAxis'),
+                           ('points', 'RefPoint'), ('systems', 'CoordSys'),
+                           ('axis-systems', 'CoordSys'),
+                           ('axis-pairs', 'CoordSys')):
+            features = read(part)
+            for entry in reference(part, kind):
+                with self.subTest(part=part, feature=entry['name']):
+                    parents = features[entry['id']].get('parents', [])
+                    self.check_parents(features, parents, selections(entry))
+
+    def check_parents(self, features, parents, expected):
+        def describe(kind, name, point):
+            return (kind, name, tuple(round(v, 6) for v in point or ()))
+
+        self.assertEqual(
+            sorted(describe(p['type'],
+                            features[p['feature']]['name']
+                            if p['feature'] is not None else '',
+                            p['point']) for p in parents),
+            sorted(describe(s['kind'], s.get('name', s.get('feature', '')),
+                            s['point'] if s['kind'] == 'vertex' else None)
+                   for s in expected))
+        for parent in parents:
+            # The body has the face, and both faces of the edge.
+            if parent['type'] == 'face':
+                self.assertEqual(len(parent['nodes']), 1)
+            if parent['type'] == 'edge':
+                for face in parent['edge']['faces']:
+                    self.assertEqual(len(face['nodes']), 1)
 
 
 if __name__ == '__main__':
