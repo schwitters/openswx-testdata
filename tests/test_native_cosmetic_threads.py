@@ -16,6 +16,9 @@ PART = FOLDER / 'threads.SLDPRT'
 # As in swCosmeticEndConditions_e and swCosmeticStandardType_e
 ENDS = ['blind', 'up to next', 'through', 'two diameters']
 STANDARDS = {-2: '', 4: 'DIN', 8: 'ISO'}
+# Copies without a text and the threads that they come from
+ORIGINALS = {120: 106, 123: 106, 217: 155, 220: 155, 178: 170, 209: 195,
+             212: 195}
 MINOR_DIAMETER = 3  # swCosmeticThreadDiameterType_e
 
 
@@ -71,6 +74,10 @@ class CosmeticThreadsTest(unittest.TestCase):
                                  STANDARDS[item['standard']])
                 for member in ('type', 'size', 'callout'):
                     self.assertEqual(thread[member], item[member])
+                original = ORIGINALS.get(item['id'])
+                self.assertEqual(thread['original'], original)
+                if original:
+                    self.assertEqual(thread['designation'], 'M6')
                 placement, = thread['placements']
                 if item['edge'] is None:
                     continue
