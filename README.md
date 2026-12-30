@@ -106,6 +106,9 @@ covers seven end conditions of the hole wizard.
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 
+Original parts with [attributes of extrusions and revolutions](verification/extrusion-attributes-001/README.md)
+cover drafts, thin walls, merged results and axes.
+
 Original parts with [sweeps and lofts](verification/sweeps-and-lofts-001/README.md) name
 the profile, the path and the sections of each of them.
 

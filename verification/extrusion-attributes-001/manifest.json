@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "native_extrusion_attribute_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-30",
+  "description": "Original parts with drafts, thin walls, merged results and axes of extrusions and revolutions.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1319,
+      "sha256": "d45a78ec6e13f6f03bbdff2ad1bc3ecfd2b650253bec13712e806dc97573484c"
+    },
+    {
+      "path": "attributes.jsonl",
+      "bytes": 18368,
+      "sha256": "dfce449033c60e16950e828eb0c10ad2e609fdb673bedbc5772b4c1463a54ab7"
+    },
+    {
+      "path": "extrusions.SLDPRT",
+      "bytes": 299119,
+      "sha256": "9c6895e17f9b33c6be80d3bcda2ec22836b03dd4b2301389187642d182def40e"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 16589,
+      "sha256": "7bd4eb80a3aa325eb4fbd52c939dae335a9d380d47edcb34259797a2ecc0251f"
+    },
+    {
+      "path": "revolutions.SLDPRT",
+      "bytes": 198355,
+      "sha256": "56ca9cd63a2ed7480583eed20006159e2db33827023ab2637f8ad0bfdcdb6133"
+    },
+    {
+      "path": "thin-base.SLDPRT",
+      "bytes": 59035,
+      "sha256": "7780edd8727be7978cf151d4670e32ba98bf9e3bc5bbea1924f1a2a90677150b"
+    }
+  ]
+}
