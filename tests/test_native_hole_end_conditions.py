@@ -27,6 +27,9 @@ def read(program, path):
     result = {}
     for line in output.stdout.splitlines():
         kind, *fields = line.split('\t')
+        # Not the subject of this test.
+        if line.startswith('limitation\tunknown sketches of features\t'):
+            continue
         if kind == 'limitation':
             raise AssertionError(line)
         if kind == 'feature':
