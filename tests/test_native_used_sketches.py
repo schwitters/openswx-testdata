@@ -60,6 +60,31 @@ class UsedSketchesTest(unittest.TestCase):
                          in by_id[profile['id']]['dimensions']]
                 self.assertTrue(any('Dia.' in name for name in names))
 
+    def test_sections_of_lofts(self):
+        # The curves of both sections in the order in which the generator has
+        # selected them. The last loft ends in a point.
+        half_disc = ['arc', 'line']
+        for part, curves, points in (
+                ('twisted-loft', [['line'] * 4, ['line'] * 4], None),
+                ('oblique-half-cone', [half_disc, half_disc], None),
+                ('oblique-half-apex', [half_disc, []], 1)):
+            with self.subTest(part=part):
+                features = features_of(f'freeform-faces-001/{part}.sldprt')
+                by_id = {feature['id']: feature for feature in features}
+                loft, = (feature for feature in features
+                         if feature['class'] == 'moBlend_c')
+                uses = loft['sketches']
+                self.assertEqual([use['role'] for use in uses],
+                                 ['profile', 'profile'])
+                self.assertEqual([by_id[use['id']]['name'] for use in uses],
+                                 ['Sketch1', 'Sketch2'])
+                sections = [by_id[use['id']]['sketch'] for use in uses]
+                self.assertEqual(
+                    [sorted(curve['type'] for curve in section['curves'])
+                     for section in sections], curves)
+                if points is not None:
+                    self.assertEqual(len(sections[1]['points']), points)
+
 
 if __name__ == '__main__':
     unittest.main()
