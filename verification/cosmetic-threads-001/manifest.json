@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_cosmetic_thread_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-30",
+  "description": "An original part with cosmetic threads and their values from the SolidWorks API.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1146,
+      "sha256": "5229fb317ce5adbdefe15652744d7ddd61cd2fa96cee375a76800923da934f18"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 12095,
+      "sha256": "a875aeab09397d4bfc513dc39ad1907cfb7f1b5e8baa4eb554a3a718c23b7311"
+    },
+    {
+      "path": "threads.SLDPRT",
+      "bytes": 183348,
+      "sha256": "e937268932175aadda33ae19ba2fe4634c86f85658c5d5e6a1a7cee0efe5f598"
+    },
+    {
+      "path": "threads.jsonl",
+      "bytes": 6350,
+      "sha256": "8be06da958acbb2465b2e61b945fdac38c83c1ca2867bca66cc69ba7aaf00aea"
+    }
+  ]
+}

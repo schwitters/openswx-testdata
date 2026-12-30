@@ -109,6 +109,9 @@ their end conditions and directions.
 Original parts with [sweeps and lofts](verification/sweeps-and-lofts-001/README.md) name
 the profile, the path and the sections of each of them.
 
+An original part with [cosmetic threads](verification/cosmetic-threads-001/README.md)
+covers their sides, ends, sizes and texts, tapped holes and patterns.
+
 An original part with [sketches](verification/sketch-geometry-001/README.md) covers
 their curves, points, positions, dimensions and relations. Another one has
 [splines, texts and 3D sketches](verification/sketch-curves-001/README.md).
