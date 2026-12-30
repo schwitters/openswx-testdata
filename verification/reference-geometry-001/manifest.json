@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "native_reference_geometry_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-30",
+  "description": "Original parts with reference planes, axes, points and coordinate systems.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1674,
+      "sha256": "4b968fa5f89a11b8a49a053830d17dfcd1c127e7bbbab7b410c408ae3a2b9015"
+    },
+    {
+      "path": "axes.SLDPRT",
+      "bytes": 76279,
+      "sha256": "afe0b449f175f244948436ee02e023989517ef3b9d021e50b729421de3b3ddfd"
+    },
+    {
+      "path": "axis-pairs.SLDPRT",
+      "bytes": 81656,
+      "sha256": "692105a8ec9581dc57bb50993ba0350cb229c405daa1d6bc82f3eec27f2739b7"
+    },
+    {
+      "path": "axis-systems.SLDPRT",
+      "bytes": 81687,
+      "sha256": "b3d98a55fc7afdabcede55053ce5b7a381cc069b73d526cb29586178b6d1b06f"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 16631,
+      "sha256": "b17549acd2cf3c044029780827b4cf801ae90514e02fd970be948b0f8a7084a2"
+    },
+    {
+      "path": "generate_directions.cs",
+      "bytes": 13718,
+      "sha256": "4b04f90eb28ed0e120776adcee8ed7346891e500a03d47469f966b01f8d4c624"
+    },
+    {
+      "path": "geometry.jsonl",
+      "bytes": 42580,
+      "sha256": "5ca24980fd5870d36db93867f4a12aac5824f0af9cf186330d8c9b355975abf3"
+    },
+    {
+      "path": "planes.SLDPRT",
+      "bytes": 164713,
+      "sha256": "521060db989e35a465f52b17dc6ca288c0edfd6bcb0d759f0affbb2c46d7d526"
+    },
+    {
+      "path": "points.SLDPRT",
+      "bytes": 89771,
+      "sha256": "6dd980fb7b499c3edc60ce15d1750f55e641035e6eb6cb2ee8bd46c6f5f9833e"
+    },
+    {
+      "path": "systems.SLDPRT",
+      "bytes": 79488,
+      "sha256": "e2b9b56c763aac5eb0687b7b02a12a19871d2cde4c885878f8252b57fba9ca03"
+    }
+  ]
+}

@@ -112,6 +112,9 @@ cover drafts, thin walls, merged results and axes.
 Original parts with [contours and bodies of features](verification/feature-bodies-001/README.md)
 cover selected contours and regions, and the bodies that a feature changes.
 
+Original parts with [reference geometry](verification/reference-geometry-001/README.md)
+cover planes, axes, points and coordinate systems.
+
 Original parts with [sweeps and lofts](verification/sweeps-and-lofts-001/README.md) name
 the profile, the path and the sections of each of them.
 
