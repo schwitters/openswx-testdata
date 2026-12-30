@@ -119,6 +119,7 @@ class UsedSketchesTest(unittest.TestCase):
                 # An edge is not a feature.
                 if item.get('path', 'edge') != 'edge':
                     sketches.append(('path', item['path']))
+                sketches += [('guide', name) for name in item['guides']]
                 with self.subTest(feature=item['feature']):
                     self.assertEqual(uses, sketches)
 
