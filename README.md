@@ -109,6 +109,9 @@ their end conditions and directions.
 Original parts with [attributes of extrusions and revolutions](verification/extrusion-attributes-001/README.md)
 cover drafts, thin walls, merged results and axes.
 
+Original parts with [contours and bodies of features](verification/feature-bodies-001/README.md)
+cover selected contours and regions, and the bodies that a feature changes.
+
 Original parts with [sweeps and lofts](verification/sweeps-and-lofts-001/README.md) name
 the profile, the path and the sections of each of them.
 

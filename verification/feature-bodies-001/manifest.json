@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "native_feature_body_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-30",
+  "description": "Original parts with selected contours and changed bodies of extrusions and revolutions.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1372,
+      "sha256": "b4fe13e5a5230c36b6425f1ed6947781e3984521b6ea922e9215494cc34e65e5"
+    },
+    {
+      "path": "attributes.jsonl",
+      "bytes": 33090,
+      "sha256": "07e0a3ab079e524fd9f5848ac19513bf2b0bfd9cfbb4767cb58de8663ec24eeb"
+    },
+    {
+      "path": "contours.SLDPRT",
+      "bytes": 192745,
+      "sha256": "4666b637151205464c513b50dbbf93c1e32acf5dca4f7d4e7604a2dc0b1da3bb"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 16768,
+      "sha256": "8aadfbd17a3f13971685b643c8670215da025f3e0d7998ffe06c7288a56ba533"
+    },
+    {
+      "path": "scope.SLDPRT",
+      "bytes": 498417,
+      "sha256": "545e723332d4a4b0ea20c5919bc48e2f05b5ccc396ec5975c70bc1e326fcd4b3"
+    }
+  ]
+}
