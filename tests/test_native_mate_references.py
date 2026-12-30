@@ -49,7 +49,8 @@ class MateReferencesTest(unittest.TestCase):
         self.assertEqual(set(self.mates), set(expected))
         for key, references in self.mates.items():
             with self.subTest(key=key):
-                found = [r['component'][-1] for r in references]
+                found = [r['component'][-1] for r in references
+                         if r['component']]
                 self.assertEqual(sorted(found) if key[1] == 'width' else found,
                                  expected[key])
 
@@ -63,6 +64,8 @@ class MateReferencesTest(unittest.TestCase):
                 continue
             found = []
             for reference in references:
+                if not reference['component']:
+                    continue
                 (step,), = reference['faces']
                 found.append((step['class'], step['numbers']))
             with self.subTest(name=name):
@@ -80,6 +83,16 @@ class MateReferencesTest(unittest.TestCase):
                 else:
                     self.assertEqual(found, [top, top])
 
+    def test_live_side_of_the_assembly(self):
+        """The generator has selected the first plane of the assembly."""
+        found = {key: [r for r in references if not r['component']]
+                 for key, references in self.mates.items()}
+        for (configuration, name), own in found.items():
+            with self.subTest(configuration=configuration, name=name):
+                self.assertEqual(own, [
+                    {'component': [], 'feature': 3, 'name': 'Front Plane'}
+                ] if name == 'assembly-plane' else [])
+
     @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
                          'swx_features not configured')
     def test_live_faces_of_the_parts(self):
@@ -96,6 +109,8 @@ class MateReferencesTest(unittest.TestCase):
                 for history in face['histories']]
         for key, references in self.mates.items():
             for reference in references:
+                if not reference['component']:
+                    continue
                 part = parts[reference['component'][-1].rsplit('-', 1)[0]]
                 for face in reference.get('faces', []):
                     steps = [(s['feature'], KINDS[s['class']], s['numbers'])
