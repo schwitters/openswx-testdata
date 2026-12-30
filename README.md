@@ -103,6 +103,9 @@ replace edges that were selected directly, through a face, or as a smooth contin
 An original part with [end conditions of holes](verification/hole-end-conditions-001/README.md)
 covers seven end conditions of the hole wizard.
 
+Original parts with [types of holes](verification/hole-types-001/README.md) cover the
+types, dimensions and slots of the hole wizard.
+
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 

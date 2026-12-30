@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "native_hole_types_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with all types of hole wizard holes and slots.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1265,
+      "sha256": "7533ac70b6060089d6a7fb8b74b6951a2f58bb384882e874995c54bf321a31df"
+    },
+    {
+      "path": "bores.SLDPRT",
+      "bytes": 245026,
+      "sha256": "24fad3c2fa9b30f8bd30cfc523649a7cec70b2bec8ad856e0847e275dd3ec0c8"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 12869,
+      "sha256": "e7875b26e58aeec2655e132bdd46d68946d5b6d13b2f2d547a2fcb42ca175f1a"
+    },
+    {
+      "path": "generate_more.cs",
+      "bytes": 11708,
+      "sha256": "ab001de82c9afc6b54afc9fe8aff575310470c6b3524e62d94f4f7ca9eb7313d"
+    },
+    {
+      "path": "holes.jsonl",
+      "bytes": 41998,
+      "sha256": "998efdbf3a922c526e2f44ff636620a2c452f3e93d985ada71c3b73a630620b8"
+    },
+    {
+      "path": "plain.SLDPRT",
+      "bytes": 187187,
+      "sha256": "e0c3858da300e13682fde618866b9fb4e9ea167991d0dfe1f0143f0e064917ed"
+    },
+    {
+      "path": "sinks.SLDPRT",
+      "bytes": 255529,
+      "sha256": "c1481456d2599ef6ecbfb4359237cae01a8779c45880b696c6c2cb90ecd23ca3"
+    },
+    {
+      "path": "taps.SLDPRT",
+      "bytes": 230152,
+      "sha256": "2562fb2a50c25f9f4d08d165cd028e6958b9825823fc05515a22094181b73067"
+    },
+    {
+      "path": "threads.SLDPRT",
+      "bytes": 159750,
+      "sha256": "7850458d6ef097d68d1740bcafc5a1bcf26fdaa2d0f677733040871f9e4ec5a3"
+    },
+    {
+      "path": "through.SLDPRT",
+      "bytes": 160111,
+      "sha256": "32a03bbe88e9e2cbf7d61b80ee796e3f27e6790be6b07ac5f4ce7c29f474b263"
+    }
+  ]
+}
