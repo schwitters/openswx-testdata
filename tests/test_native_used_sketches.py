@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 openswx contributors
 """The sketches that the features of original parts start from."""
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -17,6 +18,21 @@ def features_of(part):
     document, = json.loads(output.stdout)['files']
     configuration, = document['configurations']
     return configuration['features']
+
+
+class SweepsAndLoftsTest(unittest.TestCase):
+    def test_original_artifacts(self):
+        folder = PARTS / 'sweeps-and-lofts-001'
+        manifest = json.loads((folder / 'manifest.json').read_text('utf-8'))
+        self.assertEqual(manifest['origin'], 'original_synthetic')
+        self.assertEqual(manifest['license'], 'MIT')
+        listed = {a['path'] for a in manifest['artifacts']}
+        present = {p.name for p in folder.iterdir()} - {'manifest.json'}
+        self.assertEqual(listed, present)
+        for a in manifest['artifacts']:
+            data = (folder / a['path']).read_bytes()
+            self.assertEqual(len(data), a['bytes'])
+            self.assertEqual(hashlib.sha256(data).hexdigest(), a['sha256'])
 
 
 @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
@@ -84,6 +100,27 @@ class UsedSketchesTest(unittest.TestCase):
                      for section in sections], curves)
                 if points is not None:
                     self.assertEqual(len(sections[1]['points']), points)
+
+    def test_live_sweeps_and_lofts(self):
+        folder = 'sweeps-and-lofts-001'
+        with open(PARTS / folder / 'sketches.jsonl', encoding='utf-8') as file:
+            expected = [json.loads(line) for line in file]
+        self.assertEqual(len(expected), 12)
+        for part in ('sweeps', 'lofts'):
+            features = features_of(f'{folder}/{part}.SLDPRT')
+            names = {feature['id']: feature['name'] for feature in features}
+            by_name = {feature['name']: feature for feature in features}
+            for item in expected:
+                if item['file'] != part:
+                    continue
+                uses = [(use['role'], names[use['id']]) for use
+                        in by_name[item['feature']].get('sketches', [])]
+                sketches = [('profile', name) for name in item['profiles']]
+                # An edge is not a feature.
+                if item.get('path', 'edge') != 'edge':
+                    sketches.append(('path', item['path']))
+                with self.subTest(feature=item['feature']):
+                    self.assertEqual(uses, sketches)
 
 
 if __name__ == '__main__':

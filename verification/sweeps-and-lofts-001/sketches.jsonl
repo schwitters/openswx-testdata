@@ -1,0 +1,12 @@
+{"file":"sweeps","feature":"ProfileFirst","type":"Sweep","circle":false,"profiles":["ProfileA"],"path":"PathA","guides":[]}
+{"file":"sweeps","feature":"PathFirst","type":"Sweep","circle":false,"profiles":["ProfileB"],"path":"PathB","guides":[]}
+{"file":"sweeps","feature":"Circle","type":"Sweep","circle":true,"profiles":[],"path":"PathC","guides":[]}
+{"file":"sweeps","feature":"Spring","type":"Sweep","circle":false,"profiles":["ProfileD"],"path":"Helix","guides":[]}
+{"file":"sweeps","feature":"Spatial","type":"Sweep","circle":false,"profiles":["ProfileE"],"path":"PathE","guides":[]}
+{"file":"sweeps","feature":"Guided","type":"Sweep","circle":false,"profiles":["ProfileF"],"path":"PathF","guides":["GuideF"]}
+{"file":"sweeps","feature":"Groove","type":"SweepCut","circle":false,"profiles":["ProfileG"],"path":"PathG","guides":[]}
+{"file":"sweeps","feature":"RoundGroove","type":"SweepCut","circle":true,"profiles":[],"path":"PathH","guides":[]}
+{"file":"sweeps","feature":"AlongEdge","type":"Sweep","circle":true,"profiles":[],"path":"edge","guides":[]}
+{"file":"lofts","feature":"Three","type":"Blend","profiles":["StartA","MiddleA","EndA"],"guides":[]}
+{"file":"lofts","feature":"Reversed","type":"Blend","profiles":["EndB","StartB"],"guides":[]}
+{"file":"lofts","feature":"GuidedLoft","type":"Blend","profiles":["StartC","EndC"],"guides":["GuideC"]}

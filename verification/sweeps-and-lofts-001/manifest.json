@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "native_used_sketch_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-30",
+  "description": "Original parts with sweeps and lofts and the sketches that they use.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 990,
+      "sha256": "f802ba20b3522b53eb7e7cac86f7bf5a8e9342580497f930632cf04b3a803087"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 9935,
+      "sha256": "0c2b72c093c3e751177c7c660194a6af29609cb200552b180f15a4645584d732"
+    },
+    {
+      "path": "sweeps.SLDPRT",
+      "bytes": 269720,
+      "sha256": "d66b6a730d13950bc9eef4aabb2a0c453211a5a9d846494213d15a9dc8f57fd6"
+    },
+    {
+      "path": "lofts.SLDPRT",
+      "bytes": 111101,
+      "sha256": "8ee9d62081ce1b1c1a003dc73a0a47e8e9e1dd2da40653597ad1ddad51e13757"
+    },
+    {
+      "path": "sketches.jsonl",
+      "bytes": 1359,
+      "sha256": "f8f17c92115a3871627b302a46ed99d4c4b2f228645821e914747eb3a6c9093b"
+    }
+  ]
+}

@@ -106,6 +106,9 @@ covers seven end conditions of the hole wizard.
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 
+Original parts with [sweeps and lofts](verification/sweeps-and-lofts-001/README.md) name
+the profile, the path and the sections of each of them.
+
 An original part with [sketches](verification/sketch-geometry-001/README.md) covers
 their curves, points, positions, dimensions and relations. Another one has
 [splines, texts and 3D sketches](verification/sketch-curves-001/README.md).
