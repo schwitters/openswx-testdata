@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 openswx contributors
-"""The components that cuts of original assemblies can change."""
+"""The components in the scope of cuts, and those that they have changed."""
+from collections import Counter
 import hashlib
 import json
 import os
@@ -18,6 +19,16 @@ REMOVED = {'sel-deleted': ['plate-2']}
 def expected():
     return json.loads((DATA / 'expected.json').read_text('utf-8'))[
         'assemblies']
+
+
+def read_features(name):
+    output = subprocess.run(
+        [os.environ['OPENSWX_SWX_FEATURES'], '--json',
+         str(DATA / f'{name}.SLDASM')],
+        capture_output=True, text=True, encoding='utf-8', check=True)
+    file, = json.loads(output.stdout)['files']
+    configuration, = file['configurations']
+    return {str(f['id']): f for f in configuration['features']}
 
 
 class AssemblyScopeTest(unittest.TestCase):
@@ -44,18 +55,37 @@ class AssemblyScopeTest(unittest.TestCase):
             with self.subTest(name):
                 self.assertLessEqual(changed, scope)
 
+    # Each change of a body adds one face.
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'feature reader not configured')
+    def test_live_changes(self):
+        for name, assembly in expected().items():
+            changes = Counter()
+            read = read_features(name)
+            for number, feature in assembly['features'].items():
+                changed = read[number].get('changed_components')
+                with self.subTest(name, feature=number):
+                    # The parts have the cut then.
+                    self.assertEqual(changed is None,
+                                     feature['propagates_to_parts'])
+                for component in changed or []:
+                    path = '/'.join(c['name'] for c in component['path'])
+                    changes[path] += component['body_count']
+            if any(f['propagates_to_parts']
+                   for f in assembly['features'].values()):
+                continue
+            with self.subTest(name):
+                self.assertEqual(
+                    {c: PLATE_FACES + n for c, n in changes.items()},
+                    {c: n for c, n in assembly['faces'].items()
+                     if n > PLATE_FACES})
+
     @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
                          'feature reader not configured')
     def test_live_scope(self):
         for name, assembly in expected().items():
-            output = subprocess.run(
-                [os.environ['OPENSWX_SWX_FEATURES'], '--json',
-                 str(DATA / f'{name}.SLDASM')],
-                capture_output=True, text=True, encoding='utf-8', check=True)
-            file, = json.loads(output.stdout)['files']
-            configuration, = file['configurations']
-            read = {str(f['id']): f['affected_components']
-                    for f in configuration['features']
+            read = {i: f['affected_components']
+                    for i, f in read_features(name).items()
                     if 'affected_components' in f}
             self.assertEqual(set(read), set(assembly['features']), name)
             for number, feature in assembly['features'].items():
