@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "assemblies": {
+    "holes-auto": {
+      "30": {
+        "name": "blind",
+        "type": "simple",
+        "size": "Ø6.0",
+        "end": "blind",
+        "dimensions": {
+          "diameter": 0.0061,
+          "depth": 0.006,
+          "drill_angle": 2.05948851735331,
+          "counterbore": null
+        },
+        "components": [
+          "plate-1"
+        ]
+      },
+      "33": {
+        "name": "tap",
+        "type": "tap",
+        "size": "M6",
+        "end": "blind",
+        "dimensions": {
+          "diameter": 0.005,
+          "depth": 0.008,
+          "drill_angle": 2.059488517353309,
+          "counterbore": null
+        },
+        "components": [
+          "plate-3"
+        ]
+      },
+      "36": {
+        "name": "bore",
+        "type": "counterbore",
+        "size": "M4",
+        "end": "through all",
+        "dimensions": {
+          "diameter": 0.0045,
+          "depth": null,
+          "drill_angle": null,
+          "counterbore": {
+            "diameter": 0.0081,
+            "depth": 0.0042
+          }
+        },
+        "components": [
+          "plate-4"
+        ]
+      }
+    },
+    "holes-all": {
+      "30": {
+        "name": "blind",
+        "type": "simple",
+        "size": "Ø6.0",
+        "end": "blind",
+        "dimensions": {
+          "diameter": 0.0061,
+          "depth": 0.006,
+          "drill_angle": 2.05948851735331,
+          "counterbore": null
+        },
+        "components": [
+          "plate-1",
+          "plate-2",
+          "plate-3",
+          "plate-4"
+        ]
+      },
+      "33": {
+        "name": "tap",
+        "type": "tap",
+        "size": "M6",
+        "end": "blind",
+        "dimensions": {
+          "diameter": 0.005,
+          "depth": 0.008,
+          "drill_angle": 2.059488517353309,
+          "counterbore": null
+        },
+        "components": [
+          "plate-1",
+          "plate-2",
+          "plate-3",
+          "plate-4"
+        ]
+      },
+      "36": {
+        "name": "bore",
+        "type": "counterbore",
+        "size": "M4",
+        "end": "through all",
+        "dimensions": {
+          "diameter": 0.0045,
+          "depth": null,
+          "drill_angle": null,
+          "counterbore": {
+            "diameter": 0.0081,
+            "depth": 0.0042
+          }
+        },
+        "components": [
+          "plate-1",
+          "plate-2",
+          "plate-3",
+          "plate-4"
+        ]
+      }
+    },
+    "holes-two": {
+      "31": {
+        "name": "upper",
+        "type": "simple",
+        "size": "Ø6.0",
+        "end": "blind",
+        "dimensions": {
+          "diameter": 0.0064,
+          "depth": 0.007,
+          "drill_angle": 2.05948851735331,
+          "counterbore": null
+        },
+        "components": [
+          "plate-1"
+        ]
+      }
+    }
+  }
+}

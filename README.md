@@ -122,6 +122,9 @@ their directions, axes, planes and options, and the places of what they generate
 Original assemblies with [cuts](verification/assembly-scope-001/README.md) cover the
 components that a cut can change, and whether the parts have it, too.
 
+Original assemblies with [hole wizard holes](verification/assembly-holes-001/README.md)
+cover the ends, dimensions and components of holes that belong to the assembly.
+
 Original parts with [sheet metal](verification/sheet-metal-001/README.md) cover its
 parameters, edge flanges, hems, sketched bends, unfolded bends and flat patterns.
 
