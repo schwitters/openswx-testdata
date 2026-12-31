@@ -104,9 +104,10 @@ class AssembliesTest(unittest.TestCase):
                 configuration, = file['configurations']
                 found = {}
                 for feature in configuration['features']:
-                    components = feature.get('affected_components')
-                    if components is None:
+                    affected = feature.get('affected_components')
+                    if affected is None:
                         continue
+                    components = affected['components']
                     self.assertTrue(all(c['can_change'] for c in components))
                     found[feature['id']] = [[s['id'] for s in c['path']]
                                             for c in components]

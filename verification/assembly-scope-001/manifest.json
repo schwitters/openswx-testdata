@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "kind": "native_assembly_scope_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Scope of cuts in original assemblies",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1557,
+      "sha256": "748fd363e09ca02553bc8040222f8f69162a5d3804776f19ac567a1a60866234"
+    },
+    {
+      "path": "expected.json",
+      "bytes": 2774,
+      "sha256": "fa2ddb95fbece216089bfcb3e13db18be429b1c2cb1b03ee89248968ac841b63"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 11272,
+      "sha256": "7357c1d848bbdd2438d8279e56b552c4e28816fa092ba66b611000cd98b8ec37"
+    },
+    {
+      "path": "mark-0.SLDASM",
+      "bytes": 51570,
+      "sha256": "2d9871dc9d324d7fe01517ead85a7a188fbf48f10cec3821abc0a90495924b47"
+    },
+    {
+      "path": "pair.SLDASM",
+      "bytes": 38520,
+      "sha256": "d22e54437e5caf0a4c5f9005734d31bdf7cdfd03aeb15985cda6848f6233b7c4"
+    },
+    {
+      "path": "plate.SLDPRT",
+      "bytes": 50304,
+      "sha256": "14dce91fbea669a1ec39a5effbf476e7a66b48d4f7ae596d9b1ae94f515564f5"
+    },
+    {
+      "path": "scope-auto.SLDASM",
+      "bytes": 67711,
+      "sha256": "cf4d6aa8c6960d2c4f6af828742bddca417a2cbf9a5dfe7dda2f6c5f4fc3769f"
+    },
+    {
+      "path": "scope-nested.SLDASM",
+      "bytes": 54719,
+      "sha256": "9813dd09f9157d4bfb52d5e852ecd988b573d4a1450c3508436f47b340b46326"
+    },
+    {
+      "path": "scope-propagate.SLDASM",
+      "bytes": 58635,
+      "sha256": "8b614f6c0ee1473165ae24dcd05963a6902467dcfb4d1c0aab00710cf689c9c5"
+    },
+    {
+      "path": "scope-two.SLDASM",
+      "bytes": 77696,
+      "sha256": "52bff920c2ec7d3c74293f6d58036e41152fea8b41eec69130d91c69a22fb130"
+    },
+    {
+      "path": "sel-deleted.SLDASM",
+      "bytes": 55083,
+      "sha256": "f61f5be3f4d395e793be02507873f5470101b4278ec01178131fe2144005dcc6"
+    },
+    {
+      "path": "sel-two.SLDASM",
+      "bytes": 59698,
+      "sha256": "eb37fc776c78a0c432f8381d63ba5ecc7e65a8ef22e82c43b8c366ff7e30e853"
+    }
+  ]
+}

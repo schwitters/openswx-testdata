@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "source": "SolidWorks API",
+  "assemblies": {
+    "mark-0": {
+      "features": {
+        "34": {
+          "includes_all": false,
+          "propagates_to_parts": false,
+          "components": null
+        }
+      },
+      "faces": {
+        "plate-1": 6,
+        "plate-2": 6,
+        "plate-3": 6,
+        "plate-4": 6
+      }
+    },
+    "scope-auto": {
+      "features": {
+        "34": {
+          "includes_all": false,
+          "propagates_to_parts": false,
+          "components": [
+            "plate-1",
+            "plate-2"
+          ]
+        }
+      },
+      "faces": {
+        "plate-1": 7,
+        "plate-2": 7,
+        "plate-3": 6,
+        "plate-4": 6
+      }
+    },
+    "scope-nested": {
+      "features": {
+        "35": {
+          "includes_all": true,
+          "propagates_to_parts": false,
+          "components": [
+            "pair-1/plate-1",
+            "pair-1/plate-2",
+            "plate-1",
+            "plate-2",
+            "plate-3",
+            "plate-4"
+          ]
+        }
+      },
+      "faces": {
+        "pair-1/plate-1": 7,
+        "pair-1/plate-2": 6,
+        "plate-1": 6,
+        "plate-2": 6,
+        "plate-3": 6,
+        "plate-4": 6
+      }
+    },
+    "scope-propagate": {
+      "features": {
+        "34": {
+          "includes_all": false,
+          "propagates_to_parts": true,
+          "components": [
+            "plate-1"
+          ]
+        }
+      },
+      "faces": {
+        "plate-1": 7,
+        "plate-2": 7,
+        "plate-3": 7,
+        "plate-4": 7
+      }
+    },
+    "scope-two": {
+      "features": {
+        "34": {
+          "includes_all": false,
+          "propagates_to_parts": false,
+          "components": [
+            "plate-1",
+            "plate-2"
+          ]
+        },
+        "42": {
+          "includes_all": false,
+          "propagates_to_parts": false,
+          "components": [
+            "plate-2",
+            "plate-3"
+          ]
+        }
+      },
+      "faces": {
+        "plate-1": 7,
+        "plate-2": 8,
+        "plate-3": 7,
+        "plate-4": 6
+      }
+    },
+    "sel-deleted": {
+      "features": {
+        "34": {
+          "includes_all": false,
+          "propagates_to_parts": false,
+          "components": [
+            "plate-1",
+            "plate-3"
+          ]
+        }
+      },
+      "faces": {
+        "plate-1": 7,
+        "plate-3": 6,
+        "plate-4": 6
+      }
+    },
+    "sel-two": {
+      "features": {
+        "34": {
+          "includes_all": false,
+          "propagates_to_parts": false,
+          "components": [
+            "plate-1",
+            "plate-3"
+          ]
+        }
+      },
+      "faces": {
+        "plate-1": 7,
+        "plate-2": 6,
+        "plate-3": 6,
+        "plate-4": 6
+      }
+    }
+  }
+}

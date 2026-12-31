@@ -119,6 +119,9 @@ Original assemblies with
 [patterns and mirrors of components](verification/component-patterns-001/README.md) cover
 their directions, axes, planes and options, and the places of what they generate.
 
+Original assemblies with [cuts](verification/assembly-scope-001/README.md) cover the
+components that a cut can change, and whether the parts have it, too.
+
 Original parts with [sheet metal](verification/sheet-metal-001/README.md) cover its
 parameters, edge flanges, hems, sketched bends, unfolded bends and flat patterns.
 
