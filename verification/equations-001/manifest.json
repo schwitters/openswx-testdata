@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "native_equation_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with equations and global variables.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1557,
+      "sha256": "52888add738c0c1c6996ed869027d9f1c4815fbe05fbc9c0754d63778917b49c"
+    },
+    {
+      "path": "alone.SLDPRT",
+      "bytes": 124543,
+      "sha256": "64c894e1b065cc6221878bea41c94117261beccdc39dec1668ca7ff54f63b956"
+    },
+    {
+      "path": "broken.SLDPRT",
+      "bytes": 53074,
+      "sha256": "9f9a3f68aff487919ea544e383f137bd79c6daff3d026e879ad3654a15d09564"
+    },
+    {
+      "path": "configs.SLDPRT",
+      "bytes": 120655,
+      "sha256": "87448bd0d5f0cf90044853741f7d4cd2d700ba7a0fa5d802b80551dab7db283e"
+    },
+    {
+      "path": "counts.SLDPRT",
+      "bytes": 74284,
+      "sha256": "801500b04c9b8474bea0c5b866bad3689f0a49ae8d61ee5efc816e08f4e3be78"
+    },
+    {
+      "path": "dimensions.SLDPRT",
+      "bytes": 59132,
+      "sha256": "4f71a3dbb4ce8016048e27423dab2e0a65a8376e4a5409a15e8d114a8555ffd6"
+    },
+    {
+      "path": "disabled.SLDPRT",
+      "bytes": 51606,
+      "sha256": "179e535512c7788accd72d557e8833d411a94adc80353f0a5da3a31bec071621"
+    },
+    {
+      "path": "draft.SLDPRT",
+      "bytes": 50431,
+      "sha256": "3e4c5cfef8f3089e84457ab5d920406f218c57b501db9d217011ce262982cb2b"
+    },
+    {
+      "path": "equations.jsonl",
+      "bytes": 8078,
+      "sha256": "2f306b4f5acdba86fe6a366bda39bc7a63f97e38c8eabbc8318809cb0720aacc"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 11970,
+      "sha256": "3a62196044e0db2947f84d59bef2e012d5b6397354c2a7a5cf0d7e255331ed31"
+    },
+    {
+      "path": "globals.SLDPRT",
+      "bytes": 55589,
+      "sha256": "a687c08859d8e7cecbdb8e7b7a1cc5b691bbde2ce7f50fa70d1a94e1dd7257e2"
+    },
+    {
+      "path": "inches.SLDPRT",
+      "bytes": 55074,
+      "sha256": "b9f9b417d89b6653721f39a2e3d4c12a1b0dd1f8aa261885976800a6321c605e"
+    },
+    {
+      "path": "linked.SLDPRT",
+      "bytes": 55272,
+      "sha256": "2eac6e76ede82aa2e060c9da66e343a02070dadea9c84226b184ab5442bfea23"
+    },
+    {
+      "path": "mass.SLDPRT",
+      "bytes": 54530,
+      "sha256": "2918c074a87c5481d7d8cc3c50fd3fff698d380afc88907fa8632362b5b45a6e"
+    },
+    {
+      "path": "others.SLDPRT",
+      "bytes": 29587,
+      "sha256": "9d66fe26009a51c3e16082483415bfffb7de503ded4d477b0e5c08b33f8a742a"
+    },
+    {
+      "path": "renamed.SLDPRT",
+      "bytes": 58538,
+      "sha256": "f408f4c785dfff6007d684a17bce23d301bc02248a46ec2f84200fd22b7f7f18"
+    },
+    {
+      "path": "states.SLDPRT",
+      "bytes": 55105,
+      "sha256": "072fcb63eb93d7435bcd27af7c742ddea771a701d1188ba3b9362ac63753b59b"
+    },
+    {
+      "path": "values.SLDPRT",
+      "bytes": 60426,
+      "sha256": "939107a5d35426094e6dd0ed66b642af7037ae1f42220b71c5d33f3346a5bb09"
+    }
+  ]
+}
