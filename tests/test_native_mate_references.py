@@ -90,7 +90,8 @@ class MateReferencesTest(unittest.TestCase):
         for (configuration, name), own in found.items():
             with self.subTest(configuration=configuration, name=name):
                 self.assertEqual(own, [
-                    {'component': [], 'feature': 3, 'name': 'Front Plane'}
+                    {'component': [], 'kind': 'plane', 'feature': 3,
+                     'name': 'Front Plane'}
                 ] if name == 'assembly-plane' else [])
 
     @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),

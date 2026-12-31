@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "native_mate_references_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "References of mates in original assemblies",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1416,
+      "sha256": "7e21e9d095074c75c97c0f88e46bda765216ecddd72fa0cf9cf064462093b296"
+    },
+    {
+      "path": "block.SLDPRT",
+      "bytes": 64936,
+      "sha256": "9cf4b50cf559b21a8e9d8794514f119b01bfd0d3099eae2c9d3a1485ce50b584"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 15440,
+      "sha256": "2d7bb4932c98cd3a3e52ed8bf68092946ba2cf963a1ce4a267de30cab12dcf4d"
+    },
+    {
+      "path": "mates-components.SLDASM",
+      "bytes": 55357,
+      "sha256": "6f243fd7f2b2105cb2899b6597bdec4e6935832c0fdd25ad08cd202e345e3728"
+    },
+    {
+      "path": "mates-nested.SLDASM",
+      "bytes": 48764,
+      "sha256": "89b730aad155428b37a125dc1fd2722a23e9925b65cf2e7395b1809ad03ed143"
+    },
+    {
+      "path": "mates-own.SLDASM",
+      "bytes": 51176,
+      "sha256": "19be7f3d1381b638130d3b70f0aa79d5d50b7555053bf679692b62c9677b5d2a"
+    },
+    {
+      "path": "mates.jsonl",
+      "bytes": 18175,
+      "sha256": "24cb0bea83bf27c40b803205319ebe9a29e1f7873b2d1b9296b812a35b9256b7"
+    },
+    {
+      "path": "pin.SLDPRT",
+      "bytes": 95314,
+      "sha256": "7e60d7ddb60b28878c252c0ad83f39ab0e14d18a0d3ca5663eb41758e78d9ed9"
+    },
+    {
+      "path": "unit.SLDASM",
+      "bytes": 49655,
+      "sha256": "f2ae39813957cc3fd059a19cde28dbf6eefff1d9594cb38c8df0da430e7cd26a"
+    }
+  ]
+}

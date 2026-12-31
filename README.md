@@ -76,6 +76,9 @@ cover colours of parts, bodies, features, faces and components.
 An original assembly with [mates](verification/mates-001/README.md) covers their
 types, suppression, alignment, values and limits in two configurations.
 
+Original assemblies with [references of mates](verification/mate-references-001/README.md)
+cover planes, axes, points, coordinate systems, sketches, origins, faces, edges and vertices.
+
 Fifteen original parts with [feature trees](verification/features-001/README.md) cover
 order, folders, rollback and suppression in up to three configurations.
 
