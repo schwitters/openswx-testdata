@@ -83,6 +83,35 @@ class AssembliesTest(unittest.TestCase):
                 self.assertIn("'Copy of washer'", text)
                 self.assertIn(r"'Stift-\X2\00D8\X0\8 ''lang'''", text)
 
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'feature reader not configured')
+    def test_live_affected_components(self):
+        # The number of each component in its assembly. The parts of unit are
+        # bracket (24) and two pins.
+        expected = {
+            'drilled': {34: [[24], [25], [27, 24]]},
+            'drilled-twin': {32: [[24]], 40: [[25]], 47: [[25]]},
+            'drilled-deep': {33: [[24, 25, 24]], 41: [[24, 24, 24], [26]]},
+        }
+        for name, features in expected.items():
+            with self.subTest(name):
+                output = subprocess.run(
+                    [os.environ['OPENSWX_SWX_FEATURES'], '--json',
+                     str(DATA / (name + '.SLDASM'))],
+                    capture_output=True, text=True, encoding='utf-8',
+                    check=True)
+                file, = json.loads(output.stdout)['files']
+                configuration, = file['configurations']
+                found = {}
+                for feature in configuration['features']:
+                    components = feature.get('affected_components')
+                    if components is None:
+                        continue
+                    self.assertTrue(all(c['can_change'] for c in components))
+                    found[feature['id']] = [[s['id'] for s in c['path']]
+                                            for c in components]
+                self.assertEqual(found, features)
+
 
 if __name__ == '__main__':
     unittest.main()
