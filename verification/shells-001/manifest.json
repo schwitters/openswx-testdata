@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "native_shell_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with inward, outward and closed shells and with walls of different thicknesses.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1047,
+      "sha256": "cc64b8e8a09986bdcca3cb209bab2a9ea88cd8aaf1d1abbe08c4ad8f03e50748"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 12895,
+      "sha256": "b5e87641e5628e847b27d77cca3be07bad9ab32db3676aebe162d61510666188"
+    },
+    {
+      "path": "shellclosed.SLDPRT",
+      "bytes": 62274,
+      "sha256": "81a6436b4594327ca2f252ded69bfec31fe47d2d8933c3469cf747b5f0e33ee8"
+    },
+    {
+      "path": "shellmany.SLDPRT",
+      "bytes": 89392,
+      "sha256": "fafde57971e544e1916429239c4357a29fa02b505d65f46807e8cee848fbac96"
+    },
+    {
+      "path": "shellout.SLDPRT",
+      "bytes": 70687,
+      "sha256": "6446e7a740f74dbdf70ba1e47b1ece21cecb841db813edfa6e1e06c6bc3b4c3f"
+    },
+    {
+      "path": "shellown.SLDPRT",
+      "bytes": 69377,
+      "sha256": "9a241f549ce2782312b6883ae47f30b04f6d423bfb2cf1681b22e81a5ea2a72b"
+    },
+    {
+      "path": "shells.SLDPRT",
+      "bytes": 69358,
+      "sha256": "730c140e3f60705d8e8e1fa174126098745528a46df9843428eec75954bb47dd"
+    },
+    {
+      "path": "shells.jsonl",
+      "bytes": 1676,
+      "sha256": "ab5bc5cb14205baba82d72266a89d6173f4e3236fd42a63cca3c6ee35001f3da"
+    },
+    {
+      "path": "shelltwo.SLDPRT",
+      "bytes": 76242,
+      "sha256": "ae551f2eefe5559cf292e469c67a6eff5e5624487e0e332d551808c25ffd6c51"
+    }
+  ]
+}

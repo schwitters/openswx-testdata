@@ -115,6 +115,9 @@ their directions, axes, planes, distances and skipped instances.
 Original parts with [sheet metal](verification/sheet-metal-001/README.md) cover its
 parameters, edge flanges, hems, sketched bends, unfolded bends and flat patterns.
 
+Original parts with [shells](verification/shells-001/README.md) cover their thicknesses,
+directions, removed faces and walls with a thickness of their own.
+
 Original parts with [equations](verification/equations-001/README.md) cover global
 variables, driven dimensions, their values, units and states.
 
