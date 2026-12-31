@@ -94,6 +94,38 @@ class ColoursTest(unittest.TestCase):
                                  result.stdout + result.stderr)
                 self.assertEqual(face_colours(target.read_text()), colours)
 
+    @unittest.skipUnless(os.environ.get('OPENSWX_SWX_FEATURES'),
+                         'feature reader not configured')
+    def test_live_features(self):
+        # Colour of the part, the features, and the bodies.
+        expected = {
+            'default': ('#cad1ee', {}, {'#cad1ee'}),
+            'plain': ('#0000ff', {}, {'#0000ff'}),
+            'painted': ('#00ff00', {'Boss-Extrude2': '#ff8000'},
+                        {'#00ff00', '#800080', '#008080'}),
+        }
+        for name, (part, features, bodies) in expected.items():
+            with self.subTest(name):
+                output = subprocess.run(
+                    [os.environ['OPENSWX_SWX_FEATURES'], '--json',
+                     str(DATA / (name + '.SLDPRT'))],
+                    capture_output=True, text=True, encoding='utf-8',
+                    check=True)
+                file, = json.loads(output.stdout)['files']
+                configuration, = file['configurations']
+                self.assertEqual(configuration['colour'], part)
+                self.assertEqual({f['name']: f['colour']
+                                  for f in configuration['features']
+                                  if 'colour' in f}, features)
+                own = [b['colour'] or part for b in configuration['bodies']]
+                self.assertEqual(set(own), bodies)
+                # The faces look as in SolidWorks.
+                shown = Counter(
+                    tuple(bytes.fromhex((f['colour'] or own[f['body']])[1:]))
+                    for f in configuration['faces'])
+                self.assertEqual(shown, EXPECTED[name])
+                self.assertEqual(file['limitations'], [])
+
 
 if __name__ == '__main__':
     unittest.main()
