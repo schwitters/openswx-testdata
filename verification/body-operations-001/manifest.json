@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "native_body_operation_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with combined, deleted, kept, moved, copied and turned bodies.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1434,
+      "sha256": "b1694ed9033a7f5266bd8bf817049b5bddbe845416f45bb49f1c9c4d3c98ac48"
+    },
+    {
+      "path": "add.SLDPRT",
+      "bytes": 79692,
+      "sha256": "f2739b2bf9eead51631716cd3c34e4b4db02d3bc28701e30e92a96f5c14ddd34"
+    },
+    {
+      "path": "along.SLDPRT",
+      "bytes": 76178,
+      "sha256": "f6fa84a49e29b60009796ef9577ac9b8ec88c2ab9da408827459e9c330934d30"
+    },
+    {
+      "path": "body-operations.jsonl",
+      "bytes": 2013,
+      "sha256": "46a64ff6130a149066fd49d5a64f4b91e97a952cdb916258e015f31fe160a8cf"
+    },
+    {
+      "path": "common.SLDPRT",
+      "bytes": 83904,
+      "sha256": "77825f963f3b002cbe4353fef4c877b5bf4e42834bbd845cb34e5e7d1061b582"
+    },
+    {
+      "path": "copied.SLDPRT",
+      "bytes": 86854,
+      "sha256": "cd5990ef33fd122b52b1be1782a4c968bc4674e67d1c12267b8e89f48c9cfb11"
+    },
+    {
+      "path": "deleted.SLDPRT",
+      "bytes": 58703,
+      "sha256": "7ca301fee0407f1c95d87c5a201c6bb6d8ab04b64e21f35a07e729f5af223cd6"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 14199,
+      "sha256": "97a2b3283e81c5341aed8fbb483f1d361d1fafffd9722e8fbbcae376788a3965"
+    },
+    {
+      "path": "kept.SLDPRT",
+      "bytes": 64136,
+      "sha256": "d90a271ed7abe5fa9663c4f5e86d53644b074b3fb3fb1b4c2df2ff9a0d5a494e"
+    },
+    {
+      "path": "moved.SLDPRT",
+      "bytes": 66821,
+      "sha256": "a3207770e258e55892c464777c0ef7b93d6496a3c191a9b3332bdfdb0581bb37"
+    },
+    {
+      "path": "subtract.SLDPRT",
+      "bytes": 82378,
+      "sha256": "ea7f06b44f65af60735dbeedc1f058a2023c7f7254dec001fdfd58b48bc4d264"
+    },
+    {
+      "path": "turned.SLDPRT",
+      "bytes": 72264,
+      "sha256": "6c714827065a3eb9612d17e299ef332dab3971be2cf93a3f8842edeb48c66a12"
+    },
+    {
+      "path": "turnedcopies.SLDPRT",
+      "bytes": 70995,
+      "sha256": "e3f8d4202f44f869eef98e0b00c43d04532305cf94a194542f42e35b9aa4f1a3"
+    }
+  ]
+}
