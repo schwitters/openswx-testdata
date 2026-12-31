@@ -106,6 +106,9 @@ covers seven end conditions of the hole wizard.
 Original parts with [types of holes](verification/hole-types-001/README.md) cover the
 types, dimensions and slots of the hole wizard.
 
+Original parts with [sizes of fillets](verification/fillet-sizes-001/README.md) cover the
+types, radii and distances of fillets and chamfers.
+
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 

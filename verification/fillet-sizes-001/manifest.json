@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "kind": "native_fillet_sizes_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with all types of fillets and chamfers.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1807,
+      "sha256": "527a9f6291071700db89ac55093aeff7de343a185b33f9132b3b423389dc285f"
+    },
+    {
+      "path": "chamfers.SLDPRT",
+      "bytes": 205626,
+      "sha256": "7b1b448960ecee2eeeb0aa9ee02af42ab27aca05c05fbbcd24e4321c193205c2"
+    },
+    {
+      "path": "faces.SLDPRT",
+      "bytes": 140849,
+      "sha256": "f9955fc127c4726d5b446290840993585a7384cc4d843376ec077af5da4d8b17"
+    },
+    {
+      "path": "fillets.SLDPRT",
+      "bytes": 235113,
+      "sha256": "7d6392f28d97496550b83e81ce69ba4d7929bfc4bd091428e877b2cd22c7158b"
+    },
+    {
+      "path": "fillets.jsonl",
+      "bytes": 21568,
+      "sha256": "07bbf9233b2861e9b5cbc31e8ee643e1786882749334c2379e3e2e46a1ad067c"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 21457,
+      "sha256": "1f20866b21fab844ec38f79aa31f3255aada644a64d93dfd78f6fd9bded07e22"
+    },
+    {
+      "path": "generate_more.cs",
+      "bytes": 16327,
+      "sha256": "ff1ecff22aa8fa449c5bbff73bb1de4fb523cca9ebccfb14c9b91c6bdd6f1d1c"
+    },
+    {
+      "path": "generate_radii.cs",
+      "bytes": 13477,
+      "sha256": "39821746521448c37105c6386ed99744f0f6a4d5cc5fe0b3530f468e3dd0045b"
+    },
+    {
+      "path": "mixed.SLDPRT",
+      "bytes": 136007,
+      "sha256": "17c3aedbb2fd6d1691244864f3e707982a3090d51729740d64a584d6141d960a"
+    },
+    {
+      "path": "points.SLDPRT",
+      "bytes": 97682,
+      "sha256": "d0f285266910d1fc4adc6b08e1abe27d7626a05451a6c98c1f9d55129a185dc0"
+    },
+    {
+      "path": "radii.SLDPRT",
+      "bytes": 134856,
+      "sha256": "3e0ebc81124a3a48f7feec7bb616d6936ac29ad49dc8a84b6239ac420b790e4e"
+    },
+    {
+      "path": "variable.SLDPRT",
+      "bytes": 183978,
+      "sha256": "8eae47ab583b2b19c10e51198fd51659d2f29e33071f60b2c44fa9988eca7afe"
+    }
+  ]
+}
