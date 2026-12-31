@@ -1,0 +1,7 @@
+{"id": 41, "name": "Reverse", "reversed": true, "translates_surface": false}
+{"id": 49, "name": "Translate", "reversed": false, "translates_surface": true}
+{"id": 65, "name": "DraftOffset", "reversed": true, "translates_surface": false}
+{"id": 74, "name": "CutReverse", "reversed": true, "translates_surface": false}
+{"id": 83, "name": "CutTranslate", "reversed": false, "translates_surface": true}
+{"id": 92, "name": "CutNone", "reversed": false, "translates_surface": false}
+{"id": 101, "name": "CutBoth", "reversed": true, "translates_surface": true}

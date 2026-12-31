@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "native_sweep_option_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Options of sweeps and lofts, and offsets from a surface, with the values that the API of SolidWorks reports",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1879,
+      "sha256": "2e3b9206129163c4cca6c03ffcf3ba03474afde35cdfc014b5e112194e3c957d"
+    },
+    {
+      "path": "edgepaths.SLDPRT",
+      "bytes": 97260,
+      "sha256": "13e695e36e37c93a6382f409c73328eb465794348532e95573fe4c3a605190c3"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 25127,
+      "sha256": "3d7c6aed6d6f89d98ed74073b506817295a69f1248e8d05087abc13c82602c04"
+    },
+    {
+      "path": "loftcuts.SLDPRT",
+      "bytes": 98157,
+      "sha256": "4efa43b71f616d5418cc62faec050b484a2fe55ff3fb43dd6ee9dbc67a186fd8"
+    },
+    {
+      "path": "loftfaces.SLDPRT",
+      "bytes": 167240,
+      "sha256": "97cc8eb091b78584def233ef6edb76eea58b67c1cbecac31e58c2e32cb569b4a"
+    },
+    {
+      "path": "loftguide.SLDPRT",
+      "bytes": 69242,
+      "sha256": "7e79109fa35fb1765d67ab183c82afa99c3761220af8b3c029e960e4ca98d766"
+    },
+    {
+      "path": "loftguide1.SLDPRT",
+      "bytes": 69273,
+      "sha256": "6d25f23e18c9866fed4a69ed82e9260aff624c99e4d4e0081fd94a1031e7c970"
+    },
+    {
+      "path": "loftguide2.SLDPRT",
+      "bytes": 69610,
+      "sha256": "7f605730f3baafedae00e3ddf822f523a8bae5a3bcd2d16d5639e0d38dbe420b"
+    },
+    {
+      "path": "loftguide3.SLDPRT",
+      "bytes": 69540,
+      "sha256": "d20eae74e86e51a18071313cb9198cb94cb8810eb4a93da4d9d959824f4667bd"
+    },
+    {
+      "path": "loftopen.SLDPRT",
+      "bytes": 67769,
+      "sha256": "2e8fa7952165a27f4368aeec12da8cc57a29ac18caef58126cf564a2e959259b"
+    },
+    {
+      "path": "loftring.SLDPRT",
+      "bytes": 81609,
+      "sha256": "fd70266dee6585c877e35c339e1bbca47a5de8c3d19f4adca46fc718c5b47900"
+    },
+    {
+      "path": "lofts.SLDPRT",
+      "bytes": 165008,
+      "sha256": "6210c60a549957ad92bc85ddf7874adaf7c70d2230e453d568d97b4a51000323"
+    },
+    {
+      "path": "loftsmore.SLDPRT",
+      "bytes": 137184,
+      "sha256": "550df7211ce3dd17888cb2c67894cce0c9e4271af169a03f6826b80c60afd208"
+    },
+    {
+      "path": "loftvector.SLDPRT",
+      "bytes": 79966,
+      "sha256": "f081e426c8e5fe33cc87fc2976602b7532927f2c8da627e6a1b01bb8b68863da"
+    },
+    {
+      "path": "offsets.SLDPRT",
+      "bytes": 101924,
+      "sha256": "3675e390ebd400a6cfed4268a1e3042b1386c9eb15b9cc1e3c461686de6d7c0f"
+    },
+    {
+      "path": "offsets.jsonl",
+      "bytes": 554,
+      "sha256": "98c1a17c3674901164a4d31654301c3a9770b4a6f8512a5d4e71e78abf9b12d1"
+    },
+    {
+      "path": "options.jsonl",
+      "bytes": 23823,
+      "sha256": "716ff05f8043f085671e12cf7a87c0e5e4e3e71121ef2a804d697d027b90369e"
+    },
+    {
+      "path": "sweepcuts.SLDPRT",
+      "bytes": 112907,
+      "sha256": "cbaacca491d22396929ef8795825eab64be4b8a89c914e2f5f4892f12afaf10a"
+    },
+    {
+      "path": "sweepdata.SLDPRT",
+      "bytes": 151810,
+      "sha256": "9d9aca479687bdb60d55848e807cba26edc1d7ce83efbf32c2b2fe9a5c75f6aa"
+    },
+    {
+      "path": "sweepedge.SLDPRT",
+      "bytes": 77918,
+      "sha256": "672008c25a05b15fb510cac3684b5589adad3e74a5a92abd56b3af43cf6bef3e"
+    },
+    {
+      "path": "sweepguide.SLDPRT",
+      "bytes": 61963,
+      "sha256": "f181b6152e1e2f4413f297befd548414bef89caac96ab58c8fc36b21cf4b4fee"
+    },
+    {
+      "path": "sweepguide2.SLDPRT",
+      "bytes": 60369,
+      "sha256": "e6fe33e47bad5e336581d772cfdd8c2ecbcd67e7e7d141b81dd19525d67be01e"
+    },
+    {
+      "path": "sweepguide3.SLDPRT",
+      "bytes": 63361,
+      "sha256": "55c48fbbf3b856e0fb067f7ccf16a4bc17f306e4ca57301ae0e6d452624eedf9"
+    },
+    {
+      "path": "sweeps.SLDPRT",
+      "bytes": 160385,
+      "sha256": "4e8935793e845daeac4d33a7b078d9cf678f89267329fc2a39496547988c1bea"
+    },
+    {
+      "path": "sweepways.SLDPRT",
+      "bytes": 60416,
+      "sha256": "0d5b15d0a24abe675bf45986f10f6f4756b946cb33bb5f8eb0b27856bf953d53"
+    },
+    {
+      "path": "sweepwaytwist.SLDPRT",
+      "bytes": 41041,
+      "sha256": "0eee069842a066cbc15a2ffa1f4baf3bd659742dd00a83776a117854dcf65cb3"
+    },
+    {
+      "path": "thins.SLDPRT",
+      "bytes": 142532,
+      "sha256": "1e59e32d9317d71057401e34406f1d8fa0e0c94d887fc2e4bcd1b9d0a4861b29"
+    }
+  ]
+}

@@ -142,6 +142,9 @@ cover planes, axes, points and coordinate systems.
 Original parts with [sweeps and lofts](verification/sweeps-and-lofts-001/README.md) name
 the profile, the path and the sections of each of them.
 
+Original parts with [options of sweeps and lofts](verification/sweep-options-001/README.md)
+cover orientations, twists, directions, tangency, guide curves, thin walls and closed lofts.
+
 An original part with [cosmetic threads](verification/cosmetic-threads-001/README.md)
 covers their sides, ends, sizes and texts, tapped holes and patterns.
 
