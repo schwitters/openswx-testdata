@@ -112,6 +112,9 @@ types, radii and distances of fillets and chamfers.
 Original parts with [patterns and mirrors](verification/patterns-001/README.md) cover
 their directions, axes, planes, distances and skipped instances.
 
+Original parts with [sheet metal](verification/sheet-metal-001/README.md) cover its
+parameters, edge flanges, hems, sketched bends, unfolded bends and flat patterns.
+
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 

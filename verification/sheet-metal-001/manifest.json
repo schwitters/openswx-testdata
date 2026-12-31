@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "native_sheet_metal_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with parameters, flanges, hems, bends and flat patterns of sheet metal.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1916,
+      "sha256": "c969a909af13a65e59b31c5ee9700a3fa77293255d93b746343a3af8d2e9808e"
+    },
+    {
+      "path": "allowance.SLDPRT",
+      "bytes": 80708,
+      "sha256": "7879b53836dcc05a940113e9fda03cc4d965a9c47d759d5a98427a74a9c6fa38"
+    },
+    {
+      "path": "bends.SLDPRT",
+      "bytes": 111300,
+      "sha256": "80b0a130a4b6c2ea6193c50cd070ff3ba571391ad5bed8fe5ab80e75c432d129"
+    },
+    {
+      "path": "deduction.SLDPRT",
+      "bytes": 55206,
+      "sha256": "762d883bc0b7e218adb277c5e201c7727e75fcb8fe3fcad347c8adf9f6d59fbb"
+    },
+    {
+      "path": "edges.SLDPRT",
+      "bytes": 110629,
+      "sha256": "54338a7463898c203583068ccfa0afcf989220a4ea130a2db9e7568e7a696c27"
+    },
+    {
+      "path": "factor.SLDPRT",
+      "bytes": 78932,
+      "sha256": "0814bb5c67f0028d55c690f354af2a6be2ab4484af52c93666c5a00e7c7aafec"
+    },
+    {
+      "path": "fixed.SLDPRT",
+      "bytes": 81358,
+      "sha256": "923e3a984627ec52ee859799d67fce345134c8d51fbcc550aef85acbc4e552b8"
+    },
+    {
+      "path": "folderallowance.SLDPRT",
+      "bytes": 81741,
+      "sha256": "1225c98e5a8f7944b9419d728770abe9f224905675e559cbb90eb959c75b430d"
+    },
+    {
+      "path": "folderdeduction.SLDPRT",
+      "bytes": 79956,
+      "sha256": "a934f0d445234436f39de7f3d4c7ea29591a5b93f240b1f2b885fcbe99f6dfd2"
+    },
+    {
+      "path": "folderfactor.SLDPRT",
+      "bytes": 83422,
+      "sha256": "01be3026e771eaebd9daec11f755f07fc6f49ef10afc86dff631409425812685"
+    },
+    {
+      "path": "folds.SLDPRT",
+      "bytes": 111769,
+      "sha256": "2aa306dbfa166dbbd1d8d4955036603af05848db268c2fb1536a09181569cb3d"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 24593,
+      "sha256": "c1be3185064983c382593f714f4ad76c77322572ee2607c56a5908edd4ee8152"
+    },
+    {
+      "path": "hems.SLDPRT",
+      "bytes": 103962,
+      "sha256": "818cf402e0d078d3488c3a096f7e9ee2f7db770d586c23bf8fda5b4abdfc518d"
+    },
+    {
+      "path": "hems2.SLDPRT",
+      "bytes": 81848,
+      "sha256": "0913c3462561b34e0b2c1b33f8507683c79697438c6abe4a1275c245e872134c"
+    },
+    {
+      "path": "hems3.SLDPRT",
+      "bytes": 83020,
+      "sha256": "9623e8c55b40a29466b2e1589276379e98581bd4fc3632fd7c709a29a38da018"
+    },
+    {
+      "path": "hemsmore.SLDPRT",
+      "bytes": 115402,
+      "sha256": "26c1d7a8e5dbe88b7bb34e09296204640147baeeb303db5186fd8ad893d235ce"
+    },
+    {
+      "path": "lengths.SLDPRT",
+      "bytes": 144082,
+      "sha256": "eeb4b7d04a1838ba1df2578b00fe70f64a43fe4d87693a8829bafa409eb93516"
+    },
+    {
+      "path": "norelief.SLDPRT",
+      "bytes": 81704,
+      "sha256": "5f05b145d84bcca06d14ecaddcf644d152eda6a98221d21cb38fba2c31bb5476"
+    },
+    {
+      "path": "offsets.SLDPRT",
+      "bytes": 137698,
+      "sha256": "52001ab691c2ddb6670c15ed9c93e7888623dd11d3de233f4559715da619ce5a"
+    },
+    {
+      "path": "overrides.SLDPRT",
+      "bytes": 143777,
+      "sha256": "1950f901e35554e2d036a27697daeff6676f18f41ce68cb7892a37ec9e60ce80"
+    },
+    {
+      "path": "positions.SLDPRT",
+      "bytes": 127849,
+      "sha256": "aecca9b967b358364c7a3042a24e44c8e8c96fc3d99e55229dd5d44601285ca3"
+    },
+    {
+      "path": "profile.SLDPRT",
+      "bytes": 83951,
+      "sha256": "137b693c3b26e31dfeba52e549b25ae705493eaa8596c220de579dc2362433b4"
+    },
+    {
+      "path": "sheet-metal.jsonl",
+      "bytes": 36540,
+      "sha256": "4cc406ff0cb4d6ca76d2a31fc23093a3c89d235e8cfe2ef2dfeec179bb6dc956"
+    },
+    {
+      "path": "sheetallowance.SLDPRT",
+      "bytes": 82650,
+      "sha256": "ba261aa0936f98ff1d252936a459c4dce429e037618ac2167eb1eb083f3cd4c3"
+    },
+    {
+      "path": "sheetdeduction.SLDPRT",
+      "bytes": 83515,
+      "sha256": "a3f3fb4facc43e4182e3125650ede397c7bae2e696d686ede468c86c71a989df"
+    },
+    {
+      "path": "sheetfactor.SLDPRT",
+      "bytes": 80636,
+      "sha256": "8c6f88cf28b1da7e766ae875de36bd7b889a3cc93267c7f8c4843101949ff4b3"
+    },
+    {
+      "path": "tears.SLDPRT",
+      "bytes": 124908,
+      "sha256": "6fb0833318d341b18da80612f4593d376962759035c08dfa10dd415f59db09fa"
+    }
+  ]
+}

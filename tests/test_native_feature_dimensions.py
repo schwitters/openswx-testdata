@@ -13,6 +13,11 @@ DATA = ROOT / 'verification/feature-dimensions-001'
 UNITS = {'length': 'm', 'angle': 'rad', 'count': 'count'}
 
 
+# Two sketches are in front of the sketched bend of 'sheet'. The file does not
+# show which one it uses.
+UNCERTAIN_SKETCH = 'unknown sketches of features'
+
+
 def reference():
     """Returns the dimensions of each part and configuration."""
     result = {}
@@ -36,6 +41,10 @@ def read(program, path, configuration):
     selected = False
     for line in output.stdout.splitlines():
         kind, *fields = line.split('\t')
+        if fields and fields[0] == UNCERTAIN_SKETCH:
+            if path.stem != 'sheet':
+                raise AssertionError(line)
+            continue
         if kind in ('limitation', 'unreadable dimension'):
             raise AssertionError(line)
         if kind == 'configuration':
