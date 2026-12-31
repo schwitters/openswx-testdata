@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "native_simple_hole_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original part with simple holes of all end conditions, with drafts and offsets.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 956,
+      "sha256": "489169b77ed59e852ac434c62705d7cc34ec66c6b62395bc1d8e2e191b69f7eb"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 13201,
+      "sha256": "55751bb032fff19acf6284233408751e842a4a3d60da8e4d7952e2858f457430"
+    },
+    {
+      "path": "holes.SLDPRT",
+      "bytes": 102306,
+      "sha256": "5666d5f263296bacf8717deba7bf10787d8c23602a81e853b1dcfcfe263efcfc"
+    },
+    {
+      "path": "holes.jsonl",
+      "bytes": 1284,
+      "sha256": "8ba49fe4fab1ec186cfd1ff5aa181763e9280691d7d739f6dd2a42c880271ac1"
+    }
+  ]
+}

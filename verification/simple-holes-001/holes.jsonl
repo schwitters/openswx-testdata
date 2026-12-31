@@ -1,0 +1,10 @@
+{"id": 48, "name": "Blind", "end": 0, "diameter": 0.004, "depth": 0.012}
+{"id": 56, "name": "Through", "end": 1, "diameter": 0.0049999999999999975}
+{"id": 64, "name": "Next", "end": 2, "diameter": 0.006000000000000005}
+{"id": 72, "name": "Draft", "end": 0, "diameter": 0.0040000000000000036, "depth": 0.01, "draft": {"angle": 0.05235987755982988, "outward": true}}
+{"id": 80, "name": "DraftOut", "end": 0, "diameter": 0.0040000000000000036, "depth": 0.011, "draft": {"angle": 0.06981317007977318, "outward": false}}
+{"id": 88, "name": "Surface", "end": 4, "diameter": 0.0040000000000000036, "face": {"feature": "A", "values": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0]}}
+{"id": 96, "name": "Offset", "end": 5, "diameter": 0.0040000000000000036, "offset": 0.006, "reverse_offset": false, "translate_surface": false, "face": {"feature": "A", "values": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0]}}
+{"id": 104, "name": "OffsetBack", "end": 5, "diameter": 0.0040000000000000036, "offset": 0.007, "reverse_offset": true, "translate_surface": true, "face": {"feature": "A", "values": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0]}}
+{"id": 112, "name": "ToVertex", "end": 3, "diameter": 0.0045000000000000005, "vertex": [0.0, 0.0, 0.0]}
+{"id": 120, "name": "Middle", "end": 6, "diameter": 0.0040000000000000036, "depth": 0.008}

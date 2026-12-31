@@ -121,6 +121,9 @@ directions, removed faces and walls with a thickness of their own.
 Original parts with [operations on bodies](verification/body-operations-001/README.md) cover
 combined, deleted, kept, moved, copied and turned bodies.
 
+An original part with [simple holes](verification/simple-holes-001/README.md) covers their
+diameters, depths, ends, offsets and drafts.
+
 Original parts with [equations](verification/equations-001/README.md) cover global
 variables, driven dimensions, their values, units and states.
 
