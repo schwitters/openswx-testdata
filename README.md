@@ -124,6 +124,8 @@ components that a cut can change, and whether the parts have it, too.
 
 Original assemblies with [hole wizard holes](verification/assembly-holes-001/README.md)
 cover the ends, dimensions and components of holes that belong to the assembly.
+[Others](verification/assembly-hole-starts-001/README.md) cover the faces of components
+that they start on.
 
 Original parts with [sheet metal](verification/sheet-metal-001/README.md) cover its
 parameters, edge flanges, hems, sketched bends, unfolded bends and flat patterns.

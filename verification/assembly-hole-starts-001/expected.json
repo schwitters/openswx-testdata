@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "assemblies": {
+    "start-faces": {
+      "39": {
+        "name": "on-part",
+        "component": "plate-2",
+        "feature_id": 32,
+        "feature": "Boss-Extrude1",
+        "feature_in_component": true
+      },
+      "42": {
+        "name": "on-pocket",
+        "component": "plate-1",
+        "feature_id": 35,
+        "feature": "pocket",
+        "feature_in_component": false
+      },
+      "45": {
+        "name": "on-nested",
+        "component": "pair-1/plate-2",
+        "feature_id": 32,
+        "feature": "Boss-Extrude1",
+        "feature_in_component": true
+      }
+    },
+    "same-number": {
+      "39": {
+        "name": "on-boss",
+        "component": "shifted-1",
+        "feature_id": 35,
+        "feature": "Boss-Extrude1",
+        "feature_in_component": true
+      },
+      "42": {
+        "name": "on-pocket",
+        "component": "shifted-1",
+        "feature_id": 35,
+        "feature": "pocket",
+        "feature_in_component": false
+      },
+      "45": {
+        "name": "on-other-boss",
+        "component": "plate-3",
+        "feature_id": 32,
+        "feature": "Boss-Extrude1",
+        "feature_in_component": true
+      }
+    }
+  }
+}

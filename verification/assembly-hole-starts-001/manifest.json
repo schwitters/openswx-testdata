@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "native_assembly_hole_starts_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Faces where holes in original assemblies start",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1282,
+      "sha256": "1098c5243c882cf62db79db1d5a0136927cb506c9285e50b9dee0e013c885905"
+    },
+    {
+      "path": "expected.json",
+      "bytes": 1199,
+      "sha256": "2ecd80aef20c9b92e5aaefd946e5b1d85ede2de3c69aab12ad4b7b2674ea6c89"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 14288,
+      "sha256": "4c50661e8ac2bcf75d68861b4f748417b8904ff11b92c8c6e52e0b60e8e4383c"
+    },
+    {
+      "path": "pair.SLDASM",
+      "bytes": 38403,
+      "sha256": "c2255a85b57990b075d2529b87a01e195f1b8f1cc5d90e4a8849936fc7a8d456"
+    },
+    {
+      "path": "plate.SLDPRT",
+      "bytes": 49800,
+      "sha256": "f6a6d781f1f80a962dc3331c96dfd1c4e07895182f619afc3e90cedcee24c6d6"
+    },
+    {
+      "path": "same-number.SLDASM",
+      "bytes": 87045,
+      "sha256": "2a5c752db1d5c6c976c3f6d623cd4671ab154149c1e0cd31de8e386ca09fbee0"
+    },
+    {
+      "path": "shifted.SLDPRT",
+      "bytes": 43760,
+      "sha256": "1d21db3cdb2c10afbd74cae23ed4edf72f7a85e6a9a26f03a1f17acc67048d79"
+    },
+    {
+      "path": "start-faces.SLDASM",
+      "bytes": 89180,
+      "sha256": "0f6b6ff87f2685d4d59a2f6377ae570937e5736a8720bda8e4da1422170a4062"
+    }
+  ]
+}
