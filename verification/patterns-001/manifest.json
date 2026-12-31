@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "native_patterns_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Original parts with linear and circular patterns and mirrors.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1652,
+      "sha256": "209b350c2f074a130e17545dea6bcd5a620e92621aaf65e037a58ebbf33c71c9"
+    },
+    {
+      "path": "around.SLDPRT",
+      "bytes": 353078,
+      "sha256": "b6f140b77a4f5e27751365af8f5f3aaf6a4dd70244228b7885252328b7b5c0c0"
+    },
+    {
+      "path": "bodies.SLDPRT",
+      "bytes": 93264,
+      "sha256": "834040014d2c73d534f45d614178aad730991f35b17bb354df83b42c7c8036d6"
+    },
+    {
+      "path": "directions.SLDPRT",
+      "bytes": 221782,
+      "sha256": "1a68cb673e1cc180322c4c15d6e34a1e7e0ae631fe6ea49eedfa0e437180f8d2"
+    },
+    {
+      "path": "directions.cs",
+      "bytes": 19265,
+      "sha256": "6032fdb13d69887d35a4ee4a2a9d84bb6682f0855c7b090804fdae1281eeab24"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 19349,
+      "sha256": "922eda3f623245b6e1a880c089bb4fed0f6bdb860cba671d4685fb37aa0fb155"
+    },
+    {
+      "path": "linear.SLDPRT",
+      "bytes": 256649,
+      "sha256": "d57cf1128d77d8005d930a2489a28730f47bc3b9e80181ea7cdc95796f7ba987"
+    },
+    {
+      "path": "mirrors.SLDPRT",
+      "bytes": 150369,
+      "sha256": "ab56477882c7dca482cca14df0f891c8c59c3f426a910f076abb524baae4fcb2"
+    },
+    {
+      "path": "patterns.jsonl",
+      "bytes": 27292,
+      "sha256": "3914c593d8d16e849969f5cd053f96b1abca26f8a3a6c418a574d30bc36adaf7"
+    }
+  ]
+}

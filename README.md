@@ -109,6 +109,9 @@ types, dimensions and slots of the hole wizard.
 Original parts with [sizes of fillets](verification/fillet-sizes-001/README.md) cover the
 types, radii and distances of fillets and chamfers.
 
+Original parts with [patterns and mirrors](verification/patterns-001/README.md) cover
+their directions, axes, planes, distances and skipped instances.
+
 An original part with [revolutions](verification/revolutions-001/README.md) covers
 their end conditions and directions.
 
