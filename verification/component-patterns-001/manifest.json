@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "kind": "native_component_patterns_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2026-12-31",
+  "description": "Patterns and mirrors of components in original assemblies",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1779,
+      "sha256": "01f0c46ef6979c8f0bcd26f543501a7423456014dddb90567678c04789247570"
+    },
+    {
+      "path": "block.SLDPRT",
+      "bytes": 64936,
+      "sha256": "9cf4b50cf559b21a8e9d8794514f119b01bfd0d3099eae2c9d3a1485ce50b584"
+    },
+    {
+      "path": "circular-axis.SLDASM",
+      "bytes": 68870,
+      "sha256": "167a2191077478aa4de4c344714f030c418e89613831b7199bb425d411f3cb86"
+    },
+    {
+      "path": "circular-edge.SLDASM",
+      "bytes": 65110,
+      "sha256": "8b7a809cdace2e370bd841a5cd131dad74ef244de0e729da865c48cf17b0965a"
+    },
+    {
+      "path": "circular-equal-step.SLDASM",
+      "bytes": 72308,
+      "sha256": "9a4f643464a945b68a543a626c2553c61392b438a32a1cc3171bd3f62daee201"
+    },
+    {
+      "path": "circular-equal-symmetric.SLDASM",
+      "bytes": 69353,
+      "sha256": "52732570d99d93e74fb425ad858e075e8e3c7df42e61aa4b830850e0b73166f3"
+    },
+    {
+      "path": "circular-equal-two.SLDASM",
+      "bytes": 71431,
+      "sha256": "6ca0dcd26f65a01d5817558b394b007ee9752e0388e2dbbc12fff0894ed1b225"
+    },
+    {
+      "path": "circular-face.SLDASM",
+      "bytes": 49376,
+      "sha256": "3ac3a9511adabcc7d9e9600fa95188f1f6ee45792549b62d5755692b2fc6edd1"
+    },
+    {
+      "path": "circular-second-skipped.SLDASM",
+      "bytes": 75956,
+      "sha256": "5ef5ea110af0399b0e4ebae35c3596c90fb5f8a7662a006e2b1201791cd0f43b"
+    },
+    {
+      "path": "circular-second.SLDASM",
+      "bytes": 65879,
+      "sha256": "ebcef75b73228b72518f84fb33935f9376ace955e5c3a44c7715a5341dc4c851"
+    },
+    {
+      "path": "circular-skipped.SLDASM",
+      "bytes": 47280,
+      "sha256": "ff3048a31e058aa3d8afe317656af5f7288c9df0b670072101cb518737185cf0"
+    },
+    {
+      "path": "circular-step-equal.SLDASM",
+      "bytes": 72472,
+      "sha256": "430ac25686196cfe3aec180ddc41b7d039ac941ee3a015feb166cc7f1dd9023c"
+    },
+    {
+      "path": "circular-step.SLDASM",
+      "bytes": 65605,
+      "sha256": "f1f2b0991f80094c5a30ddddb85cd30358e05def5eeaca7ceb695a2bc328c60b"
+    },
+    {
+      "path": "circular-symmetric.SLDASM",
+      "bytes": 69433,
+      "sha256": "cdcbcd910188fbb89715421dd89220535e1fac69549ffcea4769363152bb5dd5"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 25497,
+      "sha256": "b71787db5f6ba04b475fe71bff302789e6a8e157e0857e5332dd9649c91daa8d"
+    },
+    {
+      "path": "linear-axis.SLDASM",
+      "bytes": 65055,
+      "sha256": "e6c230d61cd01e70a4685404df60ebd702a46ad946bc4d33115287debcd4d6fc"
+    },
+    {
+      "path": "linear-both-reversed.SLDASM",
+      "bytes": 74951,
+      "sha256": "7c5f7f36c1c0ebfd3d73da369278ec4d499d9b68cfca8fbcd588d19ec7848668"
+    },
+    {
+      "path": "linear-edge.SLDASM",
+      "bytes": 65234,
+      "sha256": "279dfe7273edaa8a9ca65d13031989471878b6cdb1fcab5073e4feb8d5101ad7"
+    },
+    {
+      "path": "linear-face.SLDASM",
+      "bytes": 55277,
+      "sha256": "b1ea0b739074005e315fa5c02818aac7d2e961cc1f77c9d27a9a5640ea0843ba"
+    },
+    {
+      "path": "linear-line.SLDASM",
+      "bytes": 52586,
+      "sha256": "57320c9866585048801722ad123bd58ac2db94f2793f5aa7c8661aa33463b50d"
+    },
+    {
+      "path": "linear-plane.SLDASM",
+      "bytes": 54382,
+      "sha256": "130199bebb2de71e5040d0bbc09af96fc6dcda08fd1be7499e0e710b9d6f3cdd"
+    },
+    {
+      "path": "linear-reversed.SLDASM",
+      "bytes": 63594,
+      "sha256": "a488caf555db77f9c1af134afb249f42b397d2c4bf168682da418fdcb5a99756"
+    },
+    {
+      "path": "linear-rotated-fixed.SLDASM",
+      "bytes": 58283,
+      "sha256": "de1e131a07d44d428550b2700964106635a04b8e6300e4d69bdb9dd125b38d0d"
+    },
+    {
+      "path": "linear-rotated.SLDASM",
+      "bytes": 64547,
+      "sha256": "efb8615d5c96742a917894b6cc62493ada9805697a46d8910938ddf36c50f89d"
+    },
+    {
+      "path": "linear-seed-only.SLDASM",
+      "bytes": 67874,
+      "sha256": "400c1b10e4900189f721ebd93be575486b7aec9a6e548f1b78ae2e98dcd77083"
+    },
+    {
+      "path": "linear-seeds.SLDASM",
+      "bytes": 52921,
+      "sha256": "0b5338f3b294badaa0cfe02e38741a3c19dd0ee93e9f7b991751e0203114cf1b"
+    },
+    {
+      "path": "linear-skipped-one.SLDASM",
+      "bytes": 57293,
+      "sha256": "9ff13d6edc7ec4a81446f1183428227091336f42f10418d13b10719e1bb7cee6"
+    },
+    {
+      "path": "linear-skipped.SLDASM",
+      "bytes": 81794,
+      "sha256": "95a01cee28d0fc37dd20fff48470245798e6f834d674a35cc3f1c136c8c1f9e0"
+    },
+    {
+      "path": "linear-turned.SLDASM",
+      "bytes": 51666,
+      "sha256": "912bc3be8dd7ef76d656906cdd7198b57b23c67e8c9ca2a6a5aa9251e7c86ff8"
+    },
+    {
+      "path": "linear-two.SLDASM",
+      "bytes": 76934,
+      "sha256": "9bf54c5dad117f2aeec6db2f3d08dba4f2ad0ceead9b93f60e3a4f43dbbcfd45"
+    },
+    {
+      "path": "linear-up-to-count.SLDASM",
+      "bytes": 51106,
+      "sha256": "07a2361790a852377710d68a382baf07004eba6b7915d15229d30c732366e80d"
+    },
+    {
+      "path": "linear-up-to.SLDASM",
+      "bytes": 63658,
+      "sha256": "7bbf800618eaf046a3174611768e4bdb055056bc5416e5c9c2597f0f4729ee7f"
+    },
+    {
+      "path": "mirror-0.SLDASM",
+      "bytes": 60072,
+      "sha256": "db7e1484225c530a53e19d440dd2475936e91a2cab500bd9094998f42c8f20b7"
+    },
+    {
+      "path": "mirror-1.SLDASM",
+      "bytes": 60254,
+      "sha256": "4e8291f78c82ad4cad8993cde06e6a403afacdd2844abd2d27115dd9dd88fecc"
+    },
+    {
+      "path": "mirror-2.SLDASM",
+      "bytes": 60043,
+      "sha256": "3de85ac852f4af5192e08e141ba2c6bd08d61635ce2a66800372d6c0b172ad6c"
+    },
+    {
+      "path": "mirror-3.SLDASM",
+      "bytes": 59871,
+      "sha256": "215acc564ea6794ab5cfcfa8bf02c5d3a08f86fdf4d3ebe5a008168b935c0af9"
+    },
+    {
+      "path": "mirror-face.SLDASM",
+      "bytes": 49140,
+      "sha256": "3a1e82a386d91345ec23d39437bda6ac96af38976c0fe3ab333c5b3ecc4ce84e"
+    },
+    {
+      "path": "mirror-mass.SLDASM",
+      "bytes": 64942,
+      "sha256": "19bf1ecfc7242643051a9a333e8f9ccc03cfa85eec1921cd901217d7b8f18c95"
+    },
+    {
+      "path": "mirror-opposite.SLDASM",
+      "bytes": 65549,
+      "sha256": "f05f28e759de5cdc30d8d3539457557857f48debfd6a95d33f70b25ea45d4129"
+    },
+    {
+      "path": "mirror-origin.SLDASM",
+      "bytes": 61219,
+      "sha256": "4607eb548dd2f96255186730a8220d724229a41ef3a74be8c3f6b678924f337b"
+    },
+    {
+      "path": "mirror-several.SLDASM",
+      "bytes": 42423,
+      "sha256": "d85131e9ac51c0f2d45ded5c81ccd6f7878ffa4db5143e0d5c40dd4e3ed6532e"
+    },
+    {
+      "path": "mirror-turned.SLDASM",
+      "bytes": 52849,
+      "sha256": "725b061f9a46e2dd85536a103f4179c76ea5c451ae8796122332be9ec3cbc05a"
+    },
+    {
+      "path": "nested.SLDASM",
+      "bytes": 73055,
+      "sha256": "272b2d378fbcbcbafc5230fdc3b6ddc901c223bf4dcd3408451ad5b633d96cb1"
+    },
+    {
+      "path": "patterns.jsonl",
+      "bytes": 69638,
+      "sha256": "8e6f29257662147f146fbbec48c80bb3d3033e5d7ff3801bc98db71d34c6d3a4"
+    },
+    {
+      "path": "pin.SLDPRT",
+      "bytes": 95314,
+      "sha256": "7e60d7ddb60b28878c252c0ad83f39ab0e14d18a0d3ca5663eb41758e78d9ed9"
+    },
+    {
+      "path": "suppressed.SLDASM",
+      "bytes": 49730,
+      "sha256": "66d12859f647e0e0d7690b9a4f30d6bf98e590adcea0b3320b8f5b310c054eec"
+    },
+    {
+      "path": "unit.SLDASM",
+      "bytes": 49655,
+      "sha256": "f2ae39813957cc3fd059a19cde28dbf6eefff1d9594cb38c8df0da430e7cd26a"
+    }
+  ]
+}
