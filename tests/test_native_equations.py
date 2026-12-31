@@ -21,6 +21,11 @@ ENTRIES = 19
 LENGTH_UNITS = {'inches': 0.0254}
 MILLIMETRE = 0.001
 
+UNKNOWN_CLASS = {('counts', 'Circle'), ('values', 'Circle')}
+# All sketches are on the front plane.
+PLACEMENT = {'origin': [0.0, 0.0, 0.0], 'x_axis': [1.0, 0.0, 0.0],
+             'y_axis': [0.0, 1.0, 0.0]}
+
 # SolidWorks does not store the values of these.
 WITHOUT_VALUE = {
     ('dimensions', '"Copy"'), ('draft', '"FromAngle"'), ('globals', '"Factor"'),
@@ -98,6 +103,39 @@ class NativeEquationTests(unittest.TestCase):
         linked = parts['linked']['Default']['equations']
         self.assertEqual(linked['linked_file'], 'linked.txt')
         self.assertTrue(all(e['linked'] for e in linked['equations']))
+
+        self.check_sketches(parts)
+
+    def check_sketches(self, parts):
+        """SolidWorks stores a sketch with the equation that drives it."""
+        for part in PARTS:
+            for name, configuration in parts[part].items():
+                # The class of two circles is not certain. SolidWorks does not
+                # update the geometry of suppressed sketches.
+                sketches = {f['name']: f['sketch']
+                            for f in configuration['features'] or []
+                            if f['name'] in ('Outline', 'Contour', 'Circle')
+                            and (part, f['name']) not in UNKNOWN_CLASS
+                            and f['suppression'] == 'active'}
+                for feature, sketch in sketches.items():
+                    with self.subTest(part=part, configuration=name,
+                                      sketch=feature):
+                        self.assertEqual(sketch['placement'], PLACEMENT)
+                        dimensions = {
+                            d['name']: d['value']
+                            for d in sketch['constraints']['dimensions']}
+                        if feature == 'Circle':
+                            circle, = sketch['curves']
+                            self.assertAlmostEqual(2 * circle['radius'],
+                                                   dimensions['Bore'])
+                            continue
+                        self.assertEqual(len(sketch['curves']), 4)
+                        ends = [c[end] for c in sketch['curves']
+                                for end in ('start', 'end')]
+                        for axis, key in enumerate(('Width', 'Depth')):
+                            values = [end[axis] for end in ends]
+                            self.assertAlmostEqual(max(values) - min(values),
+                                                   dimensions[key])
 
     def check_equations(self, part, name, entry, configuration):
         found = {e['text'].strip(): e
