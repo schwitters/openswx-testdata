@@ -1,0 +1,13 @@
+{"part": "types", "id": 116, "name": "Butt", "class": "CornerFeat", "CornerType": 1, "GapDistance": 0.00021, "OverlapUnderlapRatio": 1.0, "OpenBendRegion": false, "Faces": ["Wall1"]}
+{"part": "types", "id": 118, "name": "Overlap", "class": "CornerFeat", "CornerType": 2, "GapDistance": 0.00032, "OverlapUnderlapRatio": 0.75, "OpenBendRegion": false, "Faces": ["Wall2"]}
+{"part": "types", "id": 120, "name": "Underlap", "class": "CornerFeat", "CornerType": 3, "GapDistance": 0.00043, "OverlapUnderlapRatio": 0.6, "OpenBendRegion": false, "Faces": ["Wall3"]}
+{"part": "types", "id": 122, "name": "Default", "class": "CornerFeat", "CornerType": 2, "GapDistance": 0.0002, "OverlapUnderlapRatio": 1.0, "OpenBendRegion": false, "Faces": ["Wall4"]}
+{"part": "options", "id": 116, "name": "ButtOpen", "class": "CornerFeat", "CornerType": 1, "GapDistance": 0.00021, "OverlapUnderlapRatio": 1.0, "OpenBendRegion": true, "Faces": ["Wall1"]}
+{"part": "options", "id": 118, "name": "OverlapOpen", "class": "CornerFeat", "CornerType": 2, "GapDistance": 0.00032, "OverlapUnderlapRatio": 0.5, "OpenBendRegion": true, "Faces": ["Wall2"]}
+{"part": "options", "id": 120, "name": "UnderlapOpen", "class": "CornerFeat", "CornerType": 3, "GapDistance": 0.0011, "OverlapUnderlapRatio": 0.25, "OpenBendRegion": true, "Faces": ["Wall3"]}
+{"part": "options", "id": 122, "name": "WholeRatio", "class": "CornerFeat", "CornerType": 2, "GapDistance": 0.0005, "OverlapUnderlapRatio": 1.0, "OpenBendRegion": false, "Faces": ["Wall4"]}
+{"part": "several", "id": 116, "name": "TwoEnds", "class": "CornerFeat", "CornerType": 2, "GapDistance": 0.0006, "OverlapUnderlapRatio": 0.8, "OpenBendRegion": false, "Faces": ["Wall3", "Wall1"]}
+{"part": "several", "id": 118, "name": "BothSides", "class": "CornerFeat", "CornerType": 1, "GapDistance": 0.0007, "OverlapUnderlapRatio": 1.0, "OpenBendRegion": false, "Faces": ["Wall4", "Wall2"]}
+{"part": "centroid", "id": 42, "name": "Centroid", "class": "SketchPattern", "UseCentroid": true, "GeometryPattern": false, "GetReferencePointType": -1, "GetBasePoint": [0.012, 0.012, 0.0], "Sketch": 41, "PatternFeatureArray": [40]}
+{"part": "point", "id": 42, "name": "Point", "class": "SketchPattern", "UseCentroid": false, "GeometryPattern": false, "GetReferencePointType": 1, "GetBasePoint": [0.04, 0.02, 0.0], "Sketch": 41, "PatternFeatureArray": [40]}
+{"part": "geometry", "id": 42, "name": "Geometry", "class": "SketchPattern", "UseCentroid": true, "GeometryPattern": true, "GetReferencePointType": -1, "GetBasePoint": [0.012, 0.012, 0.0], "Sketch": 41, "PatternFeatureArray": [40]}

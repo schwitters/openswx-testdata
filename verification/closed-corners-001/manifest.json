@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "native_closed_corner_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2027-01-01",
+  "description": "Original parts with closed corners and sketch patterns.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1213,
+      "sha256": "1deb0eae11c467e6f19caf17326614299f0a83a5c4bb71bb95e452632636bf52"
+    },
+    {
+      "path": "centroid.SLDPRT",
+      "bytes": 63948,
+      "sha256": "76c65bdc2e386bd940cbe41ee3187f04aebfeafa6fcb1b7fd33bd7c45eb376e2"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 16375,
+      "sha256": "4302317c7603c06dc344b22ce29df2616150189222d931581a840af4d49eb164"
+    },
+    {
+      "path": "geometry.SLDPRT",
+      "bytes": 63693,
+      "sha256": "68a85a43ff12c7542ee0c1801c7afc72988956b58b99e661813ce480cc1b4370"
+    },
+    {
+      "path": "options.SLDPRT",
+      "bytes": 189835,
+      "sha256": "53ea3bc249a222fdca4893120f44dfef5ed5dc4d5ac63eae51510362b27409d7"
+    },
+    {
+      "path": "point.SLDPRT",
+      "bytes": 60477,
+      "sha256": "77d5575650cfa32173b8159ea70ae685e283dd18c83bf99dac3174aace4f32bb"
+    },
+    {
+      "path": "reference.jsonl",
+      "bytes": 2587,
+      "sha256": "9720740f9e9c318ae1647b3eb938d985b5b46c8da6d0683daee3ae2e34edc5e4"
+    },
+    {
+      "path": "several.SLDPRT",
+      "bytes": 192512,
+      "sha256": "e47c4582d1ad9f27fa78c234fbb2be2430d820af6a7f8c6281d5dd6091313357"
+    },
+    {
+      "path": "types.SLDPRT",
+      "bytes": 220632,
+      "sha256": "62aa86d8bdcc62d789c94ae8522226eb813eee3fc8b1841a9831ee52cb621a1d"
+    }
+  ]
+}

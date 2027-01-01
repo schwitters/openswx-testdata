@@ -130,6 +130,10 @@ that they start on.
 Original parts with [sheet metal](verification/sheet-metal-001/README.md) cover its
 parameters, edge flanges, hems, sketched bends, unfolded bends and flat patterns.
 
+Original parts with [closed corners and sketch patterns](verification/closed-corners-001/README.md)
+cover the types, gaps, ratios and extended faces of closed corners, and the sketches and
+base points of sketch patterns.
+
 Original parts with [shells](verification/shells-001/README.md) cover their thicknesses,
 directions, removed faces and walls with a thickness of their own.
 
