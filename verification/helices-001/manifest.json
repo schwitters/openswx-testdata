@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "native_helix_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2027-01-01",
+  "description": "Original parts with helices, spirals and mitered flanges.",
+  "artifacts": [
+    {
+      "path": "generate.cs",
+      "bytes": 16732,
+      "sha256": "de7a050a8111e7a54392bd0cb76f66979f8b75aae961146d2e37d6ce3f41277b"
+    },
+    {
+      "path": "helices.SLDPRT",
+      "bytes": 67226,
+      "sha256": "ff22ec6df0d9d26140a9df441a050f777c80224e67dcd859c85f4b653e08e325"
+    },
+    {
+      "path": "offsets.SLDPRT",
+      "bytes": 79378,
+      "sha256": "3784d2b0a06ef7ca173b227f7c646a6c0238dd0d4d34a1feaa87c0bfbe05e2dc"
+    },
+    {
+      "path": "own.SLDPRT",
+      "bytes": 83714,
+      "sha256": "0757cd312d91524dfc5c28b43ecd3bdd5554c384923b948ebde04857a0a405a1"
+    },
+    {
+      "path": "plain.SLDPRT",
+      "bytes": 78184,
+      "sha256": "1737483e418602399cec9941270c89c19b77b79b00a31fb7a25175947f1ffd4c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1487,
+      "sha256": "5a45ff016a05e82156ad8ee4470266c85d96ecfd138cf1de4bc52003844909a8"
+    },
+    {
+      "path": "reference.jsonl",
+      "bytes": 8303,
+      "sha256": "15277ad3430d458c2699c1ddf3aad4f2fe9fc11c472d60df695aac48588470e9"
+    },
+    {
+      "path": "sizes.SLDPRT",
+      "bytes": 77383,
+      "sha256": "e8e28ba2f666197a6f67c0b036120bfc9724a5565ae1c4d25aa73d1afe278d3c"
+    },
+    {
+      "path": "tapers.SLDPRT",
+      "bytes": 82327,
+      "sha256": "814ff24ba5ed74c53f3a0501aea894a844e70db36e668ce2a8839d88b55f20ae"
+    },
+    {
+      "path": "tear.SLDPRT",
+      "bytes": 90303,
+      "sha256": "042893dfcfd6e36b08a057d2f022ce09f83d73346fc9a18ee7ac7177e1a3cf02"
+    },
+    {
+      "path": "three.SLDPRT",
+      "bytes": 103604,
+      "sha256": "add0faf17825dc789348943c0b99c918a04832c83f2193357c04ad4b40faf654"
+    },
+    {
+      "path": "two.SLDPRT",
+      "bytes": 87401,
+      "sha256": "640825e82d1cfa8469749ca06fc9d745db65458c8b21e2982f88e94c08b50775"
+    },
+    {
+      "path": "variable.SLDPRT",
+      "bytes": 48531,
+      "sha256": "8cd629d45c507e6ab84584be9ba658cbde2f221d1274bc10edb785ec5487cc0d"
+    }
+  ]
+}

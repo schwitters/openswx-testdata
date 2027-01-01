@@ -134,6 +134,10 @@ Original parts with [closed corners and sketch patterns](verification/closed-cor
 cover the types, gaps, ratios and extended faces of closed corners, and the sketches and
 base points of sketch patterns.
 
+Original parts with [helices and mitered flanges](verification/helices-001/README.md) cover
+their definitions, directions and tapers, and the edges, gaps, offsets, positions and
+reliefs of the flanges.
+
 Original parts with [shells](verification/shells-001/README.md) cover their thicknesses,
 directions, removed faces and walls with a thickness of their own.
 
