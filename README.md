@@ -144,6 +144,9 @@ the edges, directions and gaps of rips, and the points of curves.
 Original parts with [fill patterns](verification/fill-patterns-001/README.md) cover the
 layouts, distances, boundaries and instances of patterns that fill a face.
 
+Original parts with [form tools](verification/form-tools-001/README.md) cover their file,
+configuration, angle, link, places and flat pattern settings.
+
 Original parts with [wraps, broken corners and cross
 breaks](verification/wraps-and-corners-001/README.md) cover the types, sizes and faces of
 wrapped sketches, and the edges, sizes and reliefs of corners in sheet metal.

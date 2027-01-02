@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "kind": "native_form_tool_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2027-01-02",
+  "description": "Original parts with form tools, and the tools.",
+  "artifacts": [
+    {
+      "path": "form-bottom.SLDPRT",
+      "bytes": 91257,
+      "sha256": "3d5c1455b4aa019a2300552b1868e52eeb50ea5452e69eef678c47594b05128e"
+    },
+    {
+      "path": "form-data.SLDPRT",
+      "bytes": 89772,
+      "sha256": "06420a301501dcf251dab8c256cb99fa45983ed4f2cd3140e24ee782531ed6fd"
+    },
+    {
+      "path": "form-flipped.SLDPRT",
+      "bytes": 88919,
+      "sha256": "d06621595c13b69926caa8e1e2b4bd40c3de8c41d22d56dbc6587b0f01cbd169"
+    },
+    {
+      "path": "form-flipturn.SLDPRT",
+      "bytes": 90837,
+      "sha256": "5f0c4a2bec520a4791b3d7757eb9df11e69116c1cf0c304151d93508fab0d8d7"
+    },
+    {
+      "path": "form-linked.SLDPRT",
+      "bytes": 89847,
+      "sha256": "17aedacdcb0f89f1d5ea5c23bfff89115f416bccde59d6decd7cb2307a7c35fb"
+    },
+    {
+      "path": "form-moved.SLDPRT",
+      "bytes": 90547,
+      "sha256": "5415fccef37109eb4154ab6069fdd0427891669b0c13be21d220625b497e88ec"
+    },
+    {
+      "path": "form-open.SLDPRT",
+      "bytes": 90882,
+      "sha256": "616dfbcb905f7856292755ca9ad0a5ff71a5d559fabbf8bfba45b79fd5cad193"
+    },
+    {
+      "path": "form-placed.SLDPRT",
+      "bytes": 90866,
+      "sha256": "6e107932c81a92e9bef822f11571ea045180aa0d93e588b6521454704d4c7cee"
+    },
+    {
+      "path": "form-plain.SLDPRT",
+      "bytes": 88923,
+      "sha256": "437f27d6805db485c8818fc90ba5f710395dc867f54e0c3e21e0e0c0aa8f6f7b"
+    },
+    {
+      "path": "form-points.SLDPRT",
+      "bytes": 120225,
+      "sha256": "5358e0fe84fc3ee289c2a2e7dde19961e46320e96b0000d23450feecf3aec375"
+    },
+    {
+      "path": "form-second.SLDPRT",
+      "bytes": 89190,
+      "sha256": "59c79bf0bca080297625b9539af2234960ef677f856973c50c32e4d87d10a24f"
+    },
+    {
+      "path": "form-small.SLDPRT",
+      "bytes": 88985,
+      "sha256": "4303e917a501417ed50ed5a9d7fa041cdd074149b375deaa8816d9a29ebb7106"
+    },
+    {
+      "path": "form-turned.SLDPRT",
+      "bytes": 90092,
+      "sha256": "9d61bcb94f2a32055d29f9a9881122a4b70e93d64d1dd672b895e4c2d0c6754d"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 13157,
+      "sha256": "fc5e1ef3097880fb1369cf11c4eafb25c7bfaef737c9e3a9f2963e2a6b60bd84"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1607,
+      "sha256": "dbac190ff0b21cd1b4ae76229c3b31e92c75ea84bcd86b661b66a6ccd1778a1f"
+    },
+    {
+      "path": "reference.jsonl",
+      "bytes": 3391,
+      "sha256": "6e5129c1b84ae69aaa0d7de1c738f996e64082b08f3b0e1728d3660baafe8d71"
+    },
+    {
+      "path": "tool-block.SLDPRT",
+      "bytes": 110822,
+      "sha256": "32672178321f4a92a7fdc90821812d1bc39a668de979cd184f947ff4a2911c19"
+    },
+    {
+      "path": "tool-open.SLDPRT",
+      "bytes": 64964,
+      "sha256": "25d21beb8d28b3e76b5b3581bbf04f21a3f4c0d7a4f55b9f41f5c10889d5f7c3"
+    },
+    {
+      "path": "tool-small.SLDPRT",
+      "bytes": 112189,
+      "sha256": "2220f028cf8e2eb9d293faa52e1c292097dc13efbbbea291a9dd3b31884da1b3"
+    }
+  ]
+}
