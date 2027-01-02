@@ -25,9 +25,8 @@ ALIGNMENTS = {0: 'none', 10: 'minimum twist'}
 INFLUENCES = {0: 'next guide', 1: 'next sharp', 2: 'next edge', 3: 'global'}
 WALLS = {0: 'one side', 1: 'other side', 2: 'mid plane', 3: 'both sides'}
 
-# The class of the first one is not certain, and the second one has direction
-# vectors at its ends.
-NOT_READ = {('edgepaths', 'Align3'), ('loftvector', 'Vector')}
+# Has direction vectors at its ends.
+NOT_READ = {('loftvector', 'Vector')}
 # A face is not recognised as a section.
 WITHOUT_PROFILES = {('loftfaces', 'Faces')}
 
