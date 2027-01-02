@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "native_fill_pattern_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2027-01-02",
+  "description": "Original parts with fill patterns.",
+  "artifacts": [
+    {
+      "path": "fill-circular.SLDPRT",
+      "bytes": 150186,
+      "sha256": "16540bffcee001e244c52166199735860d2bada7aa3f131f8ea2756f21978024"
+    },
+    {
+      "path": "fill-count.SLDPRT",
+      "bytes": 128066,
+      "sha256": "bfa6c0f6c7e1c1128cc9617a7c32f1a55a61c61f573ef9c423356f799e4a4df0"
+    },
+    {
+      "path": "fill-perforation.SLDPRT",
+      "bytes": 175673,
+      "sha256": "05f713cdba130ded97602347148982e940d971abae33f2ca38b5606e66eb757b"
+    },
+    {
+      "path": "fill-polygon.SLDPRT",
+      "bytes": 114609,
+      "sha256": "59f975daf97222279f345a91b34e6e976b196d001b1cb0a91411b473070466e1"
+    },
+    {
+      "path": "fill-square.SLDPRT",
+      "bytes": 122389,
+      "sha256": "cd4ce588c5bb499ec9f5d346329a2e0ba14066d636bcfc85cf0850ad81a57239"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 9447,
+      "sha256": "dc279d5fb82136b52c2eca420dd5b145ac0e8169f4159c154ebc7460ba768225"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1184,
+      "sha256": "d4afdc52b8f23dec85beaa6c7e56c98753315ce05e45124a717457a120d27a19"
+    },
+    {
+      "path": "reference.jsonl",
+      "bytes": 2557,
+      "sha256": "f45d4452def9375ef1b4920130c5189ca886fc6ff77fceaf5472664a3be03a3b"
+    }
+  ]
+}
