@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "native_rip_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2027-01-02",
+  "description": "Original parts with rips and curves through points.",
+  "artifacts": [
+    {
+      "path": "both.SLDPRT",
+      "bytes": 83499,
+      "sha256": "befe570ba0a6adc9c5eafd2ae03e419b9478faa806c13dcd9e25826b5d749f0a"
+    },
+    {
+      "path": "current.SLDPRT",
+      "bytes": 85543,
+      "sha256": "faee096660a79d8ee9881ef2972952efcc6191981315d1efe65fea4cbb847908"
+    },
+    {
+      "path": "curves.SLDPRT",
+      "bytes": 32334,
+      "sha256": "99fb8aef7a1ba181db9517a7ef34996de1ea38c688a667a43423ed360596c4f5"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 13538,
+      "sha256": "81c82a8be1b9dcb434ba2970437fc0f773b27f739c9107a07ec44969ef8c814a"
+    },
+    {
+      "path": "mixed.SLDPRT",
+      "bytes": 82103,
+      "sha256": "dd1ec8b5d8fa5bf3f305cf597113f63e1501b8929bd02864b83e99b0918a5d37"
+    },
+    {
+      "path": "other.SLDPRT",
+      "bytes": 84605,
+      "sha256": "3cff31e946cf2ce2094b739c485fab67ede709fb23b5c1623a5e684aef073781"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1148,
+      "sha256": "2262a9e1976e729f17096fd12865b6b2b1bcc65ad126734833d0a9dc1c2ca4b4"
+    },
+    {
+      "path": "reference.jsonl",
+      "bytes": 1188,
+      "sha256": "2a352ecae7c7fa302353bbcc748e57ad32bf395ff17a91271dc3d7c09c5622d0"
+    }
+  ]
+}

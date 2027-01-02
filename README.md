@@ -138,6 +138,9 @@ Original parts with [helices and mitered flanges](verification/helices-001/READM
 their definitions, directions and tapers, and the edges, gaps, offsets, positions and
 reliefs of the flanges.
 
+Original parts with [rips and curves through points](verification/rips-001/README.md) cover
+the edges, directions and gaps of rips, and the points of curves.
+
 Original parts with [shells](verification/shells-001/README.md) cover their thicknesses,
 directions, removed faces and walls with a thickness of their own.
 
