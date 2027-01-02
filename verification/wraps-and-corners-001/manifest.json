@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "native_wrap_and_corner_regression",
+  "origin": "original_synthetic",
+  "author": "openswx contributors",
+  "license": "MIT",
+  "producer": {
+    "revision": "33.5.0",
+    "version_major": 33,
+    "version_sp": 5
+  },
+  "captured_at": "2027-01-02",
+  "description": "Original parts with wraps, broken corners and cross breaks.",
+  "artifacts": [
+    {
+      "path": "corner-chamfer.SLDPRT",
+      "bytes": 80409,
+      "sha256": "ba9a1af3ad9e3cc0f1da8b5ef7968d97e3e581e527ded9b1cd8371ca263ff52f"
+    },
+    {
+      "path": "corner-face.SLDPRT",
+      "bytes": 80704,
+      "sha256": "e2d42d4020e2cac10e2dd1f2b0c9292c3f41f0c389e5ece59b657482dc9174cd"
+    },
+    {
+      "path": "corner-fillet.SLDPRT",
+      "bytes": 83187,
+      "sha256": "1ee6cc6d744b398ab393eaf357b80e28abf912651c1e4b59e57375679e8f4fbf"
+    },
+    {
+      "path": "corner-two.SLDPRT",
+      "bytes": 84770,
+      "sha256": "4b087b251fa36fcde2c617416a34cfd72f739e745ea02111e55082c41a3737c3"
+    },
+    {
+      "path": "cross-other.SLDPRT",
+      "bytes": 52646,
+      "sha256": "6bb004c842a9577c72db6ecdbebd2bbfe8d75ef12661a8e416b82bcfb1e56b3e"
+    },
+    {
+      "path": "cross-plain.SLDPRT",
+      "bytes": 52458,
+      "sha256": "ce17cfa457d42cfc3134604ae12f6b5348b881936ffb9034d8eda94b936ae3e7"
+    },
+    {
+      "path": "cross-reversed.SLDPRT",
+      "bytes": 52254,
+      "sha256": "ea34273d3f54d83bba1677ad59dd69bb2d155416cb70525b225f6894af33dfdd"
+    },
+    {
+      "path": "generate.cs",
+      "bytes": 16307,
+      "sha256": "cde0c94d40e21321ffeafff0d748a6cbf06b658e0184d6c037d40ebbacdfe2de"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1440,
+      "sha256": "76ff8ac6b2a1fa5d4a715860dc593b01dc0a4b51d000f44508d862f06986d72e"
+    },
+    {
+      "path": "reference.jsonl",
+      "bytes": 3269,
+      "sha256": "2b3c5da2594992d59576f8e6052222bead61bb65b3815b5d91e1bca9f1a43d34"
+    },
+    {
+      "path": "trim-chamfer.SLDPRT",
+      "bytes": 77629,
+      "sha256": "504225f33a0552e4e53d93e92478959f07abc944bc4568eba44714036b2785fa"
+    },
+    {
+      "path": "trim-fillet.SLDPRT",
+      "bytes": 76674,
+      "sha256": "4e19594fb12331191a9fc3b5fba95b7c26013950cd43583883c8eb6ff4724b64"
+    },
+    {
+      "path": "wrap-emboss.SLDPRT",
+      "bytes": 97010,
+      "sha256": "a8ac605948fec83460f6fc29a8b2ff6676a680cc7e3c0df53e825d8c1e47a8f3"
+    },
+    {
+      "path": "wrap-engrave.SLDPRT",
+      "bytes": 98149,
+      "sha256": "2c3fcfdbc6c34bfff7f1601d58108fed81365bfcf3eba8d2e19cc1f4b6774078"
+    },
+    {
+      "path": "wrap-pull.SLDPRT",
+      "bytes": 98034,
+      "sha256": "b0e8a5709cb42aaab95f92bb881a624bd353ca25a4ccf96e189d694ed086df5b"
+    },
+    {
+      "path": "wrap-reversed.SLDPRT",
+      "bytes": 94923,
+      "sha256": "50169abec7d305cef6448b1ad95285a57a5cf76ef6b00949743e580ec5f80a77"
+    },
+    {
+      "path": "wrap-scribe.SLDPRT",
+      "bytes": 94806,
+      "sha256": "cbed814b48c292190d132bcc2bbaf7558840697330369120724ffd1fb51bc80f"
+    },
+    {
+      "path": "wrap-spline.SLDPRT",
+      "bytes": 108835,
+      "sha256": "a23ec2c589d1064405eecf170eb0a589536dad6b0c5874c9537cc453ad6c3ae6"
+    }
+  ]
+}

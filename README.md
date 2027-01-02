@@ -141,6 +141,10 @@ reliefs of the flanges.
 Original parts with [rips and curves through points](verification/rips-001/README.md) cover
 the edges, directions and gaps of rips, and the points of curves.
 
+Original parts with [wraps, broken corners and cross
+breaks](verification/wraps-and-corners-001/README.md) cover the types, sizes and faces of
+wrapped sketches, and the edges, sizes and reliefs of corners in sheet metal.
+
 Original parts with [shells](verification/shells-001/README.md) cover their thicknesses,
 directions, removed faces and walls with a thickness of their own.
 
